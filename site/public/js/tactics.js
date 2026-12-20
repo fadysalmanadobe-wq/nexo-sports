@@ -242,7 +242,8 @@
     {
       matchAr: "روما × يوفنتوس",
       matchEn: "AS Roma vs Juventus",
-      score: "روما 0 - 3 يوفنتوس",
+      scoreAr: "روما 0 - 3 يوفنتوس",
+      scoreEn: "Roma 0 - 3 Juventus",
       events: [
         { min: 18, type: "goal", ar: "18' هدف كولو مواني — تقدم مبكر ليوفنتوس في الأوليمبيكو", en: "18' Kolo Muani opens scoring for Juventus" },
         { min: 42, type: "goal", ar: "42' هدف فولتماده من ركلة جزاء قبل الاستراحة", en: "42' Woltemade converts penalty" },
@@ -252,7 +253,8 @@
     {
       matchAr: "القادسية × الأهلي السعودي",
       matchEn: "Al Qadsiah vs Al Ahli Saudi",
-      score: "القادسية 0 - 2 الأهلي",
+      scoreAr: "القادسية 0 - 2 الأهلي",
+      scoreEn: "Al Qadsiah 0 - 2 Al Ahli",
       events: [
         { min: 35, type: "goal", ar: "أبو بكر سيدي كينتيه (20 عاماً) — أصغر هداف وأول غامبي يسجل بتاريخ السوبر السعودي", en: "Abubakar Sidi Kinteh (20) becomes youngest scorer in Saudi Super Cup history" },
         { min: 89, type: "red", ar: "89' بطاقة حمراء لكريستوفر بونسو باه لاعب القادسية", en: "89' Red card for Al Qadsiah's Christopher Bonsu Baah" }
@@ -261,7 +263,8 @@
     {
       matchAr: "ليفربول × توتنهام هوتسبير",
       matchEn: "Liverpool vs Tottenham",
-      score: "ليفربول 2 - 1 توتنهام",
+      scoreAr: "ليفربول 2 - 1 توتنهام",
+      scoreEn: "Liverpool 2 - 1 Tottenham",
       events: [
         { min: 30, type: "goal", ar: "ثنائية كودي غاكبو حسمت الكفة لصالح ليفربول في أنفيلد", en: "Cody Gakpo double powers Liverpool at Anfield" },
         { min: 88, type: "goal", ar: "تصديات حاسمة من أليسون في الدقائق الأخيرة تؤمن الفوز", en: "Crucial late saves from Alisson preserve 2-1 victory" }
@@ -648,7 +651,7 @@
         <div class="tac-momentum-row">
           <div class="tac-momentum-top">
             <span>${state.lang === "ar" ? m.matchAr : m.matchEn}</span>
-            <span class="nexo-pill">${m.score}</span>
+            <span class="nexo-pill">${state.lang === "ar" ? m.scoreAr : m.scoreEn}</span>
           </div>
           <div class="tac-timeline-bar">
             <div class="tac-timeline-fill"></div>

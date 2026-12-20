@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:56:31Z",
+  "updatedAt": "2026-12-20T19:32:20Z",
   "source": "football-data.org+api-football",
   "note": "Synced 34 EU matches + 5 Arab/CAF matches.",
   "matches": [
@@ -61,6 +61,25 @@
       "importance": 74
     },
     {
+      "id": "fd-565901",
+      "day": "yesterday",
+      "leagueId": "bundesliga",
+      "leagueAr": "الدوري الألماني",
+      "leagueEn": "Bundesliga",
+      "roundAr": "الجولة 14",
+      "roundEn": "MD14",
+      "homeAr": "أوغسبورغ",
+      "homeEn": "Augsburg",
+      "homeLogo": "https://crests.football-data.org/16.png",
+      "awayAr": "بادربورن",
+      "awayEn": "SC Paderborn",
+      "awayLogo": "https://crests.football-data.org/29.png",
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "status": "FT",
+      "score": "3 - 2",
+      "importance": 72
+    },
+    {
       "id": "fd-565899",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -99,25 +118,6 @@
       "importance": 72
     },
     {
-      "id": "fd-565901",
-      "day": "yesterday",
-      "leagueId": "bundesliga",
-      "leagueAr": "الدوري الألماني",
-      "leagueEn": "Bundesliga",
-      "roundAr": "الجولة 14",
-      "roundEn": "MD14",
-      "homeAr": "أوغسبورغ",
-      "homeEn": "Augsburg",
-      "homeLogo": "https://crests.football-data.org/16.png",
-      "awayAr": "بادربورن",
-      "awayEn": "SC Paderborn",
-      "awayLogo": "https://crests.football-data.org/29.png",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "FT",
-      "score": "3 - 2",
-      "importance": 72
-    },
-    {
       "id": "fd-565896",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -135,6 +135,25 @@
       "status": "FT",
       "score": "4 - 1",
       "importance": 90
+    },
+    {
+      "id": "fd-560692",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "ليدز يونايتد",
+      "homeEn": "Leeds United",
+      "homeLogo": "https://crests.football-data.org/341.png",
+      "awayAr": "فولهام",
+      "awayEn": "Fulham",
+      "awayLogo": "https://crests.football-data.org/63.png",
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "status": "FT",
+      "score": "3 - 0",
+      "importance": 76
     },
     {
       "id": "fd-560698",
@@ -173,25 +192,6 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 90
-    },
-    {
-      "id": "fd-560692",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "ليدز يونايتد",
-      "homeEn": "Leeds United",
-      "homeLogo": "https://crests.football-data.org/341.png",
-      "awayAr": "فولهام",
-      "awayEn": "Fulham",
-      "awayLogo": "https://crests.football-data.org/63.png",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "status": "FT",
-      "score": "3 - 0",
-      "importance": 76
     },
     {
       "id": "fd-564791",
@@ -365,6 +365,25 @@
       "importance": 74
     },
     {
+      "id": "fd-560697",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "سندرلاند",
+      "homeEn": "Sunderland",
+      "homeLogo": "https://crests.football-data.org/71.png",
+      "awayAr": "كريستال بالاس",
+      "awayEn": "Crystal Palace",
+      "awayLogo": "https://crests.football-data.org/354.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "2 - 2",
+      "importance": 76
+    },
+    {
       "id": "fd-560693",
       "day": "today",
       "leagueId": "epl",
@@ -401,25 +420,6 @@
       "status": "FT",
       "score": "1 - 2",
       "importance": 74
-    },
-    {
-      "id": "fd-560697",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "سندرلاند",
-      "homeEn": "Sunderland",
-      "homeLogo": "https://crests.football-data.org/71.png",
-      "awayAr": "كريستال بالاس",
-      "awayEn": "Crystal Palace",
-      "awayLogo": "https://crests.football-data.org/354.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "2 - 2",
-      "importance": 76
     },
     {
       "id": "fd-560694",
@@ -550,7 +550,7 @@
       "awayEn": "Udinese",
       "awayLogo": "https://crests.football-data.org/115.png",
       "kickoffUtc": "2026-12-20T17:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": "0 - 2",
       "importance": 74
     },
@@ -570,7 +570,7 @@
       "awayLogo": "https://crests.football-data.org/88.png",
       "kickoffUtc": "2026-12-20T17:30:00Z",
       "status": "LIVE",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "importance": 74
     },
     {
@@ -588,8 +588,8 @@
       "awayEn": "Elche",
       "awayLogo": "https://crests.football-data.org/285.png",
       "kickoffUtc": "2026-12-20T17:30:00Z",
-      "status": "LIVE",
-      "score": "1 - 0",
+      "status": "FT",
+      "score": "2 - 0",
       "importance": 74
     },
     {
@@ -608,7 +608,7 @@
       "awayLogo": "https://crests.football-data.org/18.png",
       "kickoffUtc": "2026-12-20T18:30:00Z",
       "status": "LIVE",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "importance": 72
     },
     {
@@ -740,13 +740,13 @@
       "awayEn": "CS Sfaxien",
       "awayLogo": "https://media.api-sports.io/football/teams/983.png",
       "kickoffUtc": "2026-12-20T19:00:00+00:00",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "0 - 0",
       "importance": 96
     }
   ],
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-20T18:56:31Z"
+  "_lastApiFootballAt": "2026-12-20T19:32:20Z"
 }

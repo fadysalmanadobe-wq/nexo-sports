@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:41:24Z",
+  "updatedAt": "2026-12-20T17:28:00Z",
   "source": "football-data.org",
   "note": "Fetched 34 matches via football-data.org free tier (Arabic names + marquee ranking).",
   "matches": [
@@ -493,8 +493,8 @@
       "awayEn": "Atleti",
       "awayLogo": "https://crests.football-data.org/78.png",
       "kickoffUtc": "2026-12-20T15:15:00Z",
-      "status": "LIVE",
-      "score": "0 - 1",
+      "status": "FT",
+      "score": "0 - 2",
       "importance": 92
     },
     {
@@ -513,7 +513,7 @@
       "awayLogo": "https://crests.football-data.org/66.png",
       "kickoffUtc": "2026-12-20T16:30:00Z",
       "status": "LIVE",
-      "score": "0 - 0",
+      "score": "2 - 1",
       "importance": 98
     },
     {

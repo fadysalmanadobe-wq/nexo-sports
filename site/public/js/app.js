@@ -356,6 +356,8 @@
     "RB Leipzig": { code: "RBL", bg: "#dc2626" },
     "Dortmund": { code: "BVB", bg: "#ca8a04" },
     "Al Ahli Saudi": { code: "AHL", bg: "#047857" },
+    "Al Nassr": { code: "NSR", bg: "#ca8a04" },
+    "Al Kholood": { code: "KHL", bg: "#991b1b" },
     "Al Qadsiah": { code: "QAD", bg: "#d97706" },
     "Al Ahly (EGY)": { code: "ASC", bg: "#dc2626" },
     "Raja Casablanca": { code: "RCA", bg: "#15803d" },

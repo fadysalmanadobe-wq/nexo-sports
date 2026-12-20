@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:18:49Z",
+  "updatedAt": "2026-12-20T16:41:24Z",
   "source": "football-data.org",
   "note": "Fetched 34 matches via football-data.org free tier (Arabic names + marquee ranking).",
   "matches": [
@@ -61,25 +61,6 @@
       "importance": 74
     },
     {
-      "id": "fd-565899",
-      "day": "yesterday",
-      "leagueId": "bundesliga",
-      "leagueAr": "الدوري الألماني",
-      "leagueEn": "Bundesliga",
-      "roundAr": "الجولة 14",
-      "roundEn": "MD14",
-      "homeAr": "ماينز",
-      "homeEn": "Mainz",
-      "homeLogo": "https://crests.football-data.org/15.png",
-      "awayAr": "كولن",
-      "awayEn": "1. FC Köln",
-      "awayLogo": "https://crests.football-data.org/1.png",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "FT",
-      "score": "2 - 2",
-      "importance": 72
-    },
-    {
       "id": "fd-565895",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -115,6 +96,25 @@
       "kickoffUtc": "2026-12-19T14:30:00Z",
       "status": "FT",
       "score": "3 - 2",
+      "importance": 72
+    },
+    {
+      "id": "fd-565899",
+      "day": "yesterday",
+      "leagueId": "bundesliga",
+      "leagueAr": "الدوري الألماني",
+      "leagueEn": "Bundesliga",
+      "roundAr": "الجولة 14",
+      "roundEn": "MD14",
+      "homeAr": "ماينز",
+      "homeEn": "Mainz",
+      "homeLogo": "https://crests.football-data.org/15.png",
+      "awayAr": "كولن",
+      "awayEn": "1. FC Köln",
+      "awayLogo": "https://crests.football-data.org/1.png",
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "status": "FT",
+      "score": "2 - 2",
       "importance": 72
     },
     {
@@ -232,6 +232,25 @@
       "importance": 88
     },
     {
+      "id": "fd-564792",
+      "day": "yesterday",
+      "leagueId": "laliga",
+      "leagueAr": "الدوري الإسباني",
+      "leagueEn": "La Liga",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "أوساسونا",
+      "homeEn": "Osasuna",
+      "homeLogo": "https://crests.football-data.org/79.png",
+      "awayAr": "فياريال",
+      "awayEn": "Villarreal",
+      "awayLogo": "https://crests.football-data.org/94.png",
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "status": "FT",
+      "score": "1 - 3",
+      "importance": 78
+    },
+    {
       "id": "fd-565898",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -268,25 +287,6 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 98
-    },
-    {
-      "id": "fd-564792",
-      "day": "yesterday",
-      "leagueId": "laliga",
-      "leagueAr": "الدوري الإسباني",
-      "leagueEn": "La Liga",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "أوساسونا",
-      "homeEn": "Osasuna",
-      "homeLogo": "https://crests.football-data.org/79.png",
-      "awayAr": "فياريال",
-      "awayEn": "Villarreal",
-      "awayLogo": "https://crests.football-data.org/94.png",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "status": "FT",
-      "score": "1 - 3",
-      "importance": 78
     },
     {
       "id": "fd-558481",
@@ -474,7 +474,7 @@
       "awayEn": "Stuttgart",
       "awayLogo": "https://crests.football-data.org/10.png",
       "kickoffUtc": "2026-12-20T14:30:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": "2 - 1",
       "importance": 80
     },
@@ -512,8 +512,8 @@
       "awayEn": "Man United",
       "awayLogo": "https://crests.football-data.org/66.png",
       "kickoffUtc": "2026-12-20T16:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "0 - 0",
       "importance": 98
     },
     {
@@ -531,8 +531,8 @@
       "awayEn": "Hoffenheim",
       "awayLogo": "https://crests.football-data.org/2.png",
       "kickoffUtc": "2026-12-20T16:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "0 - 0",
       "importance": 72
     },
     {

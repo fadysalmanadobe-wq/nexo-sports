@@ -267,6 +267,7 @@ def enrich_existing_matches(matches):
 
 def main():
     payload = load_existing()
+    old_matches_json = json.dumps(payload.get("matches", []), ensure_ascii=False, sort_keys=True)
     api_key = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -278,14 +279,21 @@ def main():
                 payload["source"] = "football-data.org"
                 payload["note"] = f"Fetched {len(matches)} matches via football-data.org free tier (Arabic names + marquee ranking)."
             else:
-                payload["note"] = "API responded with 0 matches in window; kept previous feed."
+                print("API responded with 0 matches in window; leaving live-feed.json unchanged.")
+                return
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
-            payload["note"] = f"API fetch skipped ({exc}); kept previous feed."
+            print(f"API fetch skipped ({exc}); leaving live-feed.json unchanged.")
+            return
     else:
         if payload.get("matches"):
             payload["matches"] = enrich_existing_matches(payload["matches"])
         payload["source"] = payload.get("source") or "nexo-baseline-static"
         payload["note"] = "Enriched local feed with Arabic club names and marquee ranking."
+
+    new_matches_json = json.dumps(payload.get("matches", []), ensure_ascii=False, sort_keys=True)
+    if os.path.exists(FEED_PATH) and new_matches_json == old_matches_json:
+        print(f"No match changes detected ({len(payload.get('matches', []))} matches); skipping write to save Actions quota.")
+        return
 
     payload["updatedAt"] = now_iso
 

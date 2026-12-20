@@ -341,9 +341,17 @@
         const isFT = m.status === "FT";
         const isLive = m.status === "LIVE";
         const isHot = m.importance >= 94;
-        const centerHtml = isFT || isLive
-          ? (m.score || "0 - 0")
-          : `${timeStr}${shiftLabel ? `<span class="nexo-day-shift">${shiftLabel}</span>` : ""}`;
+        let centerHtml;
+        let centerDir = "";
+        if (isFT || isLive) {
+          const parts = String(m.score || "0 - 0").split("-").map((s) => s.trim());
+          const homeScore = parts[0] !== undefined ? parts[0] : "0";
+          const awayScore = parts[1] !== undefined ? parts[1] : "0";
+          centerHtml = `<span class="nexo-score-num nexo-score-home">${homeScore}</span><span class="nexo-score-sep">-</span><span class="nexo-score-num nexo-score-away">${awayScore}</span>`;
+        } else {
+          centerDir = ' dir="ltr"';
+          centerHtml = `${timeStr}${shiftLabel ? `<span class="nexo-day-shift">${shiftLabel}</span>` : ""}`;
+        }
         const badgeText = isLive ? (state.lang === "ar" ? "مباشر الآن" : "LIVE") : (isFT ? `${t.statusFT} • ${timeStr}` : t.statusUPCOMING);
         const badgeClass = isLive ? "nexo-status-live" : (isFT ? "nexo-status-ft" : "nexo-status-upcoming");
 
@@ -355,7 +363,7 @@
             </div>
             <div class="nexo-match-fixture">
               <span class="nexo-team-wrap nexo-team-wrap-home"><span class="nexo-team nexo-team-home">${state.lang === "ar" ? m.homeAr : m.homeEn}</span>${clubChip(m.homeEn, m.homeLogo)}</span>
-              <span class="nexo-score-box ${isFT ? "" : "is-time"}" dir="ltr">${centerHtml}</span>
+              <span class="nexo-score-box ${isFT || isLive ? "is-score" : "is-time"}"${centerDir}>${centerHtml}</span>
               <span class="nexo-team-wrap nexo-team-wrap-away">${clubChip(m.awayEn, m.awayLogo)}<span class="nexo-team nexo-team-away">${state.lang === "ar" ? m.awayAr : m.awayEn}</span></span>
             </div>
             <div class="nexo-match-status-col">

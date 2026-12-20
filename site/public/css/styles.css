@@ -916,3 +916,19 @@
 .nexo-match-row.is-live {
   border-color: rgba(239, 68, 68, 0.45);
 }
+
+/* Fix RTL/LTR score alignment: home score always sits beside home team */
+.nexo-score-box.is-score {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  direction: inherit;
+}
+.nexo-score-num {
+  min-width: 1.15ch;
+  text-align: center;
+}
+.nexo-score-sep {
+  opacity: 0.7;
+}

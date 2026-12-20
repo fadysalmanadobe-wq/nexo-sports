@@ -53,6 +53,40 @@
     safeSet(VOTES_KEY, JSON.stringify(state.votes));
   }
 
+  function cloudCount(docId, fieldKey) {
+    if (window.nexoVotesCloud && typeof window.nexoVotesCloud.getCount === "function") {
+      return window.nexoVotesCloud.getCount(docId, fieldKey);
+    }
+    return 0;
+  }
+
+  function cloudDelta(docId, deltas) {
+    if (window.nexoVotesCloud && typeof window.nexoVotesCloud.applyDelta === "function") {
+      window.nexoVotesCloud.applyDelta(docId, deltas);
+    }
+  }
+
+  function updateSyncBadge() {
+    const el = document.getElementById("voteSyncNote");
+    if (!el) return;
+    const isAr = state.lang === "ar";
+    const st = (window.nexoVotesCloud && window.nexoVotesCloud.getStatus()) || "local";
+    if (st === "live") {
+      el.textContent = isAr
+        ? "تصويت مباشر مشترك عبر Firebase Firestore"
+        : "Live crowd voting via Firebase Firestore";
+      el.style.borderColor = "rgba(34, 197, 94, 0.55)";
+      el.style.color = "#86efac";
+    } else {
+      el.textContent = isAr
+        ? "حفظ محلي • فعّل Firestore لجمع أصوات كل الزوار"
+        : "Local mode • Enable Firestore for live crowd totals";
+      el.style.borderColor = "rgba(245, 158, 11, 0.42)";
+      el.style.color = "";
+    }
+  }
+
+
   // Interactive Juventus 3-0 Roma (79') Transition Steps
   const JUVE_STEPS = [
     {
@@ -355,8 +389,11 @@
     const isAr = state.lang === "ar";
     wrap.innerHTML = LINEUP_DUELS.map((d) => {
       const pick = state.votes.lineups[d.id] || null;
-      const pctA = pick === "a" ? 100 : pick === "b" ? 0 : 50;
-      const pctB = pick === "b" ? 100 : pick === "a" ? 0 : 50;
+      const cA = cloudCount("lineup_" + d.id, "a");
+      const cB = cloudCount("lineup_" + d.id, "b");
+      const total = cA + cB;
+      const pctA = total > 0 ? Math.round((cA / total) * 100) : (pick === "a" ? 100 : pick === "b" ? 0 : 50);
+      const pctB = total > 0 ? 100 - pctA : (pick === "b" ? 100 : pick === "a" ? 0 : 50);
       const statusText = pick
         ? isAr
           ? `صوتك: ${pick === "a" ? d.a.ar : d.b.ar} (تحدثت بالملعب)`
@@ -384,7 +421,7 @@
           </div>
           <div class="tac-duel-meta">
             <span>${statusText}</span>
-            <span>${pick ? "100%" : "0 / 0"}</span>
+            <span>${total > 0 ? (cA + " / " + cB) : (pick ? "100%" : "0 / 0")}</span>
           </div>
         </div>
       `;
@@ -394,8 +431,15 @@
       btn.addEventListener("click", () => {
         const duelId = btn.getAttribute("data-duel");
         const pick = btn.getAttribute("data-pick");
-        state.votes.lineups[duelId] = pick;
-        persistVotes();
+        const prev = state.votes.lineups[duelId] || null;
+        if (prev !== pick) {
+          const deltas = {};
+          if (prev) deltas[prev] = -1;
+          deltas[pick] = 1;
+          state.votes.lineups[duelId] = pick;
+          persistVotes();
+          cloudDelta("lineup_" + duelId, deltas);
+        }
         const duelObj = LINEUP_DUELS.find((x) => x.id === duelId);
         if (duelObj && state.team !== duelObj.team) {
           state.team = duelObj.team;
@@ -418,12 +462,16 @@
       const home = isAr ? m.homeAr : m.homeEn;
       const away = isAr ? m.awayAr : m.awayEn;
       const outPick = state.votes.outcomes[m.id] || null;
-      const homePct = outPick === "home" ? 100 : 0;
-      const drawPct = outPick === "draw" ? 100 : 0;
-      const awayPct = outPick === "away" ? 100 : 0;
-      const barH = outPick ? homePct : 33.3;
-      const barD = outPick ? drawPct : 33.4;
-      const barA = outPick ? awayPct : 33.3;
+      const cH = cloudCount("match_" + m.id, "home");
+      const cD = cloudCount("match_" + m.id, "draw");
+      const cA = cloudCount("match_" + m.id, "away");
+      const totalOut = cH + cD + cA;
+      const homePct = totalOut > 0 ? Math.round((cH / totalOut) * 100) : (outPick === "home" ? 100 : 0);
+      const drawPct = totalOut > 0 ? Math.round((cD / totalOut) * 100) : (outPick === "draw" ? 100 : 0);
+      const awayPct = totalOut > 0 ? Math.max(0, 100 - homePct - drawPct) : (outPick === "away" ? 100 : 0);
+      const barH = (totalOut > 0 || outPick) ? homePct : 33.3;
+      const barD = (totalOut > 0 || outPick) ? drawPct : 33.4;
+      const barA = (totalOut > 0 || outPick) ? awayPct : 33.3;
 
       const pickedScorers = Array.isArray(state.votes.scorers[m.id]) ? state.votes.scorers[m.id] : [];
       const savedExact = state.votes.exact[m.id] || null;
@@ -434,7 +482,7 @@
           const picked = pickedScorers.includes(s.id);
           return `<button type="button" class="tac-scorer-chip${picked ? " is-picked" : ""}" data-mid="${m.id}" data-sid="${s.id}">
             <span>${isAr ? s.ar : s.en}</span>
-            <small>${picked ? "✓" : "+"}</small>
+            <small>${cloudCount("scorers_" + m.id, s.id) > 0 ? cloudCount("scorers_" + m.id, s.id) : (picked ? "✓" : "+")}</small>
           </button>`;
         })
         .join("");
@@ -465,20 +513,20 @@
           <div class="tac-vote-block">
             <div class="tac-vote-title">
               <span>${isAr ? "مين بتتوقع يفوز؟" : "Who wins?"}</span>
-              <span class="tac-vote-count">${outPick ? (isAr ? "تم تسجيل صوتك" : "Vote recorded") : (isAr ? "صوّت الآن" : "Vote now")}</span>
+              <span class="tac-vote-count">${totalOut > 0 ? (totalOut + (isAr ? " صوت" : " votes")) : (outPick ? (isAr ? "تم تسجيل صوتك" : "Vote recorded") : (isAr ? "صوّت الآن" : "Vote now"))}</span>
             </div>
             <div class="tac-outcome-opts">
               <button type="button" class="tac-outcome-btn${outPick === "home" ? " is-voted" : ""}" data-out-match="${m.id}" data-out-pick="home">
                 <span>${home}</span>
-                <span class="tac-outcome-pct">${outPick ? homePct + "%" : "—"}</span>
+                <span class="tac-outcome-pct">${(totalOut > 0 || outPick) ? homePct + "%" : "—"}</span>
               </button>
               <button type="button" class="tac-outcome-btn${outPick === "draw" ? " is-voted" : ""}" data-out-match="${m.id}" data-out-pick="draw">
                 <span>${isAr ? "تعادل" : "Draw"}</span>
-                <span class="tac-outcome-pct">${outPick ? drawPct + "%" : "—"}</span>
+                <span class="tac-outcome-pct">${(totalOut > 0 || outPick) ? drawPct + "%" : "—"}</span>
               </button>
               <button type="button" class="tac-outcome-btn${outPick === "away" ? " is-voted" : ""}" data-out-match="${m.id}" data-out-pick="away">
                 <span>${away}</span>
-                <span class="tac-outcome-pct">${outPick ? awayPct + "%" : "—"}</span>
+                <span class="tac-outcome-pct">${(totalOut > 0 || outPick) ? awayPct + "%" : "—"}</span>
               </button>
             </div>
             <div class="tac-mini-bar">
@@ -534,8 +582,15 @@
       btn.addEventListener("click", () => {
         const mid = btn.getAttribute("data-out-match");
         const pick = btn.getAttribute("data-out-pick");
-        state.votes.outcomes[mid] = pick;
-        persistVotes();
+        const prev = state.votes.outcomes[mid] || null;
+        if (prev !== pick) {
+          const deltas = {};
+          if (prev) deltas[prev] = -1;
+          deltas[pick] = 1;
+          state.votes.outcomes[mid] = pick;
+          persistVotes();
+          cloudDelta("match_" + mid, deltas);
+        }
         renderPredictions();
       });
     });
@@ -567,10 +622,12 @@
         const sid = btn.getAttribute("data-sid");
         const list = Array.isArray(state.votes.scorers[mid]) ? state.votes.scorers[mid].slice() : [];
         const idx = list.indexOf(sid);
-        if (idx >= 0) list.splice(idx, 1);
-        else list.push(sid);
+        const deltas = {};
+        if (idx >= 0) { list.splice(idx, 1); deltas[sid] = -1; }
+        else { list.push(sid); deltas[sid] = 1; }
         state.votes.scorers[mid] = list;
         persistVotes();
+        cloudDelta("scorers_" + mid, deltas);
         renderPredictions();
       });
     });
@@ -626,6 +683,7 @@
     renderPredictions();
     renderMomentum();
     setJuveStep(state.step);
+    updateSyncBadge();
   }
 
   function bind() {
@@ -685,5 +743,12 @@
     bind();
     applyLang();
     playAllJuve();
+    if (window.nexoVotesCloud && typeof window.nexoVotesCloud.init === "function") {
+      window.nexoVotesCloud.init(function () {
+        renderLineupPolls();
+        renderPredictions();
+        updateSyncBadge();
+      });
+    }
   }
 })();

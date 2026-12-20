@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public aggregate poll counters for NEXO Tactics Lab
+    match /nexo_polls/{pollId} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().size() <= 40;
+      allow delete: if false;
+    }
+
+    // Lock down everything else by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

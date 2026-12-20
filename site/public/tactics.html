@@ -171,7 +171,7 @@
               <p class="nexo-section-sub">توقّع الفائز، سجّل النتيجة الدقيقة، واختر مسجلي الأهداف المحتملين</p>
             </div>
             <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;">
-              <span class="tac-demo-note">حفظ محلي على متصفحك • جاهز للربط بـ Firebase</span>
+              <span id="voteSyncNote" class="tac-demo-note">حفظ محلي على متصفحك • فعّل Firestore لأصوات الجمهور المباشرة</span>
               <button id="resetVotesBtn" class="tac-btn" type="button">تصفير أصواتي</button>
             </div>
           </div>
@@ -180,6 +180,7 @@
       </section>
     </main>
 
+    <script src="js/firebase-votes.js"></script>
     <script src="js/tactics.js"></script>
   </body>
 </html>

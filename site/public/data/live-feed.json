@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:53:34Z",
+  "updatedAt": "2026-12-20T23:25:49Z",
   "source": "football-data.org+api-football",
   "note": "Synced 34 EU matches + 5 Arab/CAF matches.",
   "matches": [
@@ -80,6 +80,25 @@
       "importance": 90
     },
     {
+      "id": "fd-565899",
+      "day": "yesterday",
+      "leagueId": "bundesliga",
+      "leagueAr": "الدوري الألماني",
+      "leagueEn": "Bundesliga",
+      "roundAr": "الجولة 14",
+      "roundEn": "MD14",
+      "homeAr": "ماينز",
+      "homeEn": "Mainz",
+      "homeLogo": "https://crests.football-data.org/15.png",
+      "awayAr": "كولن",
+      "awayEn": "1. FC Köln",
+      "awayLogo": "https://crests.football-data.org/1.png",
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "status": "FT",
+      "score": "2 - 2",
+      "importance": 72
+    },
+    {
       "id": "fd-565895",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -118,23 +137,23 @@
       "importance": 72
     },
     {
-      "id": "fd-565899",
+      "id": "fd-560698",
       "day": "yesterday",
-      "leagueId": "bundesliga",
-      "leagueAr": "الدوري الألماني",
-      "leagueEn": "Bundesliga",
-      "roundAr": "الجولة 14",
-      "roundEn": "MD14",
-      "homeAr": "ماينز",
-      "homeEn": "Mainz",
-      "homeLogo": "https://crests.football-data.org/15.png",
-      "awayAr": "كولن",
-      "awayEn": "1. FC Köln",
-      "awayLogo": "https://crests.football-data.org/1.png",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "بورنموث",
+      "homeEn": "Bournemouth",
+      "homeLogo": "https://crests.football-data.org/bournemouth.png",
+      "awayAr": "كوفنتري سيتي",
+      "awayEn": "Coventry City",
+      "awayLogo": "https://crests.football-data.org/1076.png",
+      "kickoffUtc": "2026-12-19T15:00:00Z",
       "status": "FT",
-      "score": "2 - 2",
-      "importance": 72
+      "score": "1 - 1",
+      "importance": 76
     },
     {
       "id": "fd-560696",
@@ -172,25 +191,6 @@
       "kickoffUtc": "2026-12-19T15:00:00Z",
       "status": "FT",
       "score": "3 - 0",
-      "importance": 76
-    },
-    {
-      "id": "fd-560698",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "بورنموث",
-      "homeEn": "Bournemouth",
-      "homeLogo": "https://crests.football-data.org/bournemouth.png",
-      "awayAr": "كوفنتري سيتي",
-      "awayEn": "Coventry City",
-      "awayLogo": "https://crests.football-data.org/1076.png",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "status": "FT",
-      "score": "1 - 1",
       "importance": 76
     },
     {
@@ -232,25 +232,6 @@
       "importance": 88
     },
     {
-      "id": "fd-564792",
-      "day": "yesterday",
-      "leagueId": "laliga",
-      "leagueAr": "الدوري الإسباني",
-      "leagueEn": "La Liga",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "أوساسونا",
-      "homeEn": "Osasuna",
-      "homeLogo": "https://crests.football-data.org/79.png",
-      "awayAr": "فياريال",
-      "awayEn": "Villarreal",
-      "awayLogo": "https://crests.football-data.org/94.png",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "status": "FT",
-      "score": "1 - 3",
-      "importance": 78
-    },
-    {
       "id": "fd-565898",
       "day": "yesterday",
       "leagueId": "bundesliga",
@@ -287,6 +268,25 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 98
+    },
+    {
+      "id": "fd-564792",
+      "day": "yesterday",
+      "leagueId": "laliga",
+      "leagueAr": "الدوري الإسباني",
+      "leagueEn": "La Liga",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "أوساسونا",
+      "homeEn": "Osasuna",
+      "homeLogo": "https://crests.football-data.org/79.png",
+      "awayAr": "فياريال",
+      "awayEn": "Villarreal",
+      "awayLogo": "https://crests.football-data.org/94.png",
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "status": "FT",
+      "score": "1 - 3",
+      "importance": 78
     },
     {
       "id": "fd-558481",
@@ -403,6 +403,25 @@
       "importance": 74
     },
     {
+      "id": "fd-560693",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "برايتون",
+      "homeEn": "Brighton Hove",
+      "homeLogo": "https://crests.football-data.org/397.png",
+      "awayAr": "إيبسويتش تاون",
+      "awayEn": "Ipswich Town",
+      "awayLogo": "https://crests.football-data.org/349.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "4 - 0",
+      "importance": 80
+    },
+    {
       "id": "fd-558488",
       "day": "today",
       "leagueId": "seriea",
@@ -439,25 +458,6 @@
       "status": "FT",
       "score": "2 - 2",
       "importance": 76
-    },
-    {
-      "id": "fd-560693",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "برايتون",
-      "homeEn": "Brighton Hove",
-      "homeLogo": "https://crests.football-data.org/397.png",
-      "awayAr": "إيبسويتش تاون",
-      "awayEn": "Ipswich Town",
-      "awayLogo": "https://crests.football-data.org/349.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "4 - 0",
-      "importance": 80
     },
     {
       "id": "fd-565897",
@@ -748,5 +748,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-20T22:53:34Z"
+  "_lastApiFootballAt": "2026-12-20T23:25:49Z"
 }

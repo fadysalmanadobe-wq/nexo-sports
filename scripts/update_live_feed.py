@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """
 NEXO Sports — Automated Zero-Cost Live Feed Updater
-Runs on GitHub Actions cron (every 10 min) or locally.
+Runs on GitHub Actions cron (every 5 min) or locally.
 Uses only Python stdlib (zero pip installs needed).
+
+Features:
+- Arabic club name dictionary (CLUB_NAMES_AR) so UI never falls back to English club names.
+- Smart marquee importance scoring (calc_importance) so big clashes stand out visually.
+- Preserves Arab/African matches when merged with NEXO_MATCHES_PREVIEW on the frontend.
 
 Environment variables:
   FOOTBALL_DATA_API_KEY  (optional) Free key from https://www.football-data.org/
@@ -18,12 +23,143 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED_PATH = os.path.join(ROOT, "site", "public", "data", "live-feed.json")
 
 LEAGUE_MAP = {
-    "PL": ("epl", "الدوري الإنجليزي", "Premier League", 95),
-    "PD": ("laliga", "الدوري الإسباني", "La Liga", 92),
-    "SA": ("seriea", "الدوري الإيطالي", "Serie A", 90),
-    "BL1": ("bundesliga", "الدوري الألماني", "Bundesliga", 88),
-    "CL": ("ucl", "دوري أبطال أوروبا", "Champions League", 99),
+    "PL": ("epl", "الدوري الإنجليزي", "Premier League", 76),
+    "PD": ("laliga", "الدوري الإسباني", "La Liga", 74),
+    "SA": ("seriea", "الدوري الإيطالي", "Serie A", 74),
+    "BL1": ("bundesliga", "الدوري الألماني", "Bundesliga", 72),
+    "CL": ("ucl", "دوري أبطال أوروبا", "Champions League", 92),
 }
+
+CLUB_NAMES_AR = {
+    # Premier League
+    "Arsenal": "أرسنال",
+    "Aston Villa": "أستون فيلا",
+    "Bournemouth": "بورنموث",
+    "Brentford": "برينتفورد",
+    "Brighton Hove": "برايتون",
+    "Brighton": "برايتون",
+    "Chelsea": "تشيلسي",
+    "Coventry City": "كوفنتري سيتي",
+    "Crystal Palace": "كريستال بالاس",
+    "Everton": "إيفرتون",
+    "Fulham": "فولهام",
+    "Hull City": "هال سيتي",
+    "Ipswich Town": "إيبسويتش تاون",
+    "Leeds United": "ليدز يونايتد",
+    "Liverpool": "ليفربول",
+    "Man City": "مانشستر سيتي",
+    "Man United": "مانشستر يونايتد",
+    "Newcastle": "نيوكاسل يونايتد",
+    "Nottingham": "نوتنغهام فورست",
+    "Nottm Forest": "نوتنغهام فورست",
+    "Sunderland": "سندرلاند",
+    "Tottenham": "توتنهام هوتسبير",
+    "West Ham": "وست هام يونايتد",
+    "Wolverhampton": "وولفرهامبتون",
+    # La Liga
+    "Alavés": "ديبورتيفو ألافيس",
+    "Athletic": "أتلتيك بيلباو",
+    "Atleti": "أتلتيكو مدريد",
+    "Atlético Madrid": "أتلتيكو مدريد",
+    "Barça": "برشلونة",
+    "Barcelona": "برشلونة",
+    "Celta": "سيلتا فيغو",
+    "Celta Vigo": "سيلتا فيغو",
+    "Deportivo": "ديبورتيفو لاكورونيا",
+    "Elche": "إلتشي",
+    "Espanyol": "إسبانيول",
+    "Getafe": "خيتافي",
+    "Girona": "جيرونا",
+    "Levante": "ليفانتي",
+    "Málaga": "ملقا",
+    "Osasuna": "أوساسونا",
+    "Rayo Vallecano": "رايو فاليكانو",
+    "Real Betis": "ريال بيتيس",
+    "Real Madrid": "ريال مدريد",
+    "Real Sociedad": "ريال سوسيداد",
+    "Santander": "راسينغ سانتاندير",
+    "Sevilla FC": "إشبيلية",
+    "Sevilla": "إشبيلية",
+    "Valencia": "فالنسيا",
+    "Villarreal": "فياريال",
+    # Serie A
+    "AC Milan": "ميلان",
+    "Milan": "ميلان",
+    "Atalanta": "أتالانتا",
+    "Bologna": "بولونيا",
+    "Cagliari": "كالياري",
+    "Como 1907": "كومو",
+    "Como": "كومو",
+    "Fiorentina": "فيورنتينا",
+    "Genoa": "جنوى",
+    "Inter": "إنتر ميلان",
+    "Juventus": "يوفنتوس",
+    "Lazio": "لاتسيو",
+    "Monza": "مونزا",
+    "Napoli": "نابولي",
+    "Parma": "بارما",
+    "AS Roma": "روما",
+    "Roma": "روما",
+    "Sassuolo": "ساسولو",
+    "Torino": "تورينو",
+    "Udinese": "أودينيزي",
+    "Venezia FC": "فينيزيا",
+    # Bundesliga
+    "1. FC Köln": "كولن",
+    "Augsburg": "أوغسبورغ",
+    "Bayern": "بايرن ميونخ",
+    "Dortmund": "بوروسيا دورتموند",
+    "Elversberg": "إلفيرسبيرغ",
+    "Frankfurt": "آينتراخت فرانكفورت",
+    "Freiburg": "فرايبورغ",
+    "HSV": "هامبورغ",
+    "Hoffenheim": "هوفنهايم",
+    "Leverkusen": "باير ليفركوزن",
+    "M'gladbach": "بوروسيا مونشنغلادباخ",
+    "Mainz": "ماينز",
+    "RB Leipzig": "لايبزيغ",
+    "SC Paderborn": "بادربورن",
+    "Schalke": "شالكه 04",
+    "Schalke 04": "شالكه 04",
+    "Stuttgart": "شتوتغارت",
+    "Union Berlin": "أونيون برلين",
+    "Wolfsburg": "فولفسبورغ",
+}
+
+TIER_1_CLUBS = {
+    "Arsenal", "Liverpool", "Man City", "Man United", "Chelsea", "Tottenham",
+    "Real Madrid", "Barça", "Barcelona", "Atleti", "Atlético Madrid",
+    "Juventus", "Inter", "Milan", "AC Milan", "Napoli", "Roma", "AS Roma", "Atalanta",
+    "Bayern", "Dortmund", "Leverkusen", "RB Leipzig",
+}
+
+TIER_2_CLUBS = {
+    "Aston Villa", "Newcastle", "Brighton Hove", "Brighton",
+    "Sevilla FC", "Sevilla", "Real Sociedad", "Villarreal", "Valencia", "Athletic", "Real Betis", "Celta", "Deportivo",
+    "Lazio", "Fiorentina", "Bologna", "Stuttgart", "Frankfurt", "Freiburg",
+}
+
+
+def translate_club_ar(name: str) -> str:
+    return CLUB_NAMES_AR.get(name, name)
+
+
+def calc_importance(comp_code: str, home_en: str, away_en: str) -> int:
+    base = LEAGUE_MAP.get(comp_code, ("", "", "", 72))[3]
+    score = base
+    h1, a1 = home_en in TIER_1_CLUBS, away_en in TIER_1_CLUBS
+    h2, a2 = home_en in TIER_2_CLUBS, away_en in TIER_2_CLUBS
+    if h1 and a1:
+        score = max(score + 22, 95)
+    elif h1 or a1:
+        score += 14
+        if h2 or a2:
+            score += 4
+    elif h2 and a2:
+        score += 8
+    elif h2 or a2:
+        score += 4
+    return min(100, score)
 
 
 def load_existing():
@@ -67,7 +203,7 @@ def fetch_football_data(api_key: str):
         comp_code = (m.get("competition") or {}).get("code", "")
         if comp_code not in LEAGUE_MAP:
             continue
-        league_id, league_ar, league_en, base_imp = LEAGUE_MAP[comp_code]
+        league_id, league_ar, league_en, _ = LEAGUE_MAP[comp_code]
         home = m.get("homeTeam") or {}
         away = m.get("awayTeam") or {}
         ft = (m.get("score") or {}).get("fullTime") or {}
@@ -83,6 +219,8 @@ def fetch_football_data(api_key: str):
         if ft.get("home") is not None and ft.get("away") is not None:
             score = f"{ft['home']} - {ft['away']}"
 
+        home_en = home.get("shortName") or home.get("name") or "Home"
+        away_en = away.get("shortName") or away.get("name") or "Away"
         utc_iso = m.get("utcDate", now.isoformat().replace("+00:00", "Z"))
         md = m.get("matchday")
         round_ar = f"الجولة {md}" if md else league_ar
@@ -97,18 +235,33 @@ def fetch_football_data(api_key: str):
                 "leagueEn": league_en,
                 "roundAr": round_ar,
                 "roundEn": round_en,
-                "homeAr": home.get("shortName") or home.get("name") or "Home",
-                "homeEn": home.get("shortName") or home.get("name") or "Home",
+                "homeAr": translate_club_ar(home_en),
+                "homeEn": home_en,
                 "homeLogo": home.get("crest"),
-                "awayAr": away.get("shortName") or away.get("name") or "Away",
-                "awayEn": away.get("shortName") or away.get("name") or "Away",
+                "awayAr": translate_club_ar(away_en),
+                "awayEn": away_en,
                 "awayLogo": away.get("crest"),
                 "kickoffUtc": utc_iso,
                 "status": status,
                 "score": score,
-                "importance": base_imp,
+                "importance": calc_importance(comp_code, home_en, away_en),
             }
         )
+    return matches
+
+
+def enrich_existing_matches(matches):
+    code_by_league = {v[0]: k for k, v in LEAGUE_MAP.items()}
+    for m in matches:
+        home_en = m.get("homeEn", "")
+        away_en = m.get("awayEn", "")
+        if home_en:
+            m["homeAr"] = translate_club_ar(home_en)
+        if away_en:
+            m["awayAr"] = translate_club_ar(away_en)
+        comp_code = code_by_league.get(m.get("leagueId", ""), "")
+        if comp_code:
+            m["importance"] = calc_importance(comp_code, home_en, away_en)
     return matches
 
 
@@ -123,14 +276,16 @@ def main():
             if matches:
                 payload["matches"] = matches
                 payload["source"] = "football-data.org"
-                payload["note"] = f"Fetched {len(matches)} matches via football-data.org free tier."
+                payload["note"] = f"Fetched {len(matches)} matches via football-data.org free tier (Arabic names + marquee ranking)."
             else:
                 payload["note"] = "API responded with 0 matches in window; kept previous feed."
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
             payload["note"] = f"API fetch skipped ({exc}); kept previous feed."
     else:
+        if payload.get("matches"):
+            payload["matches"] = enrich_existing_matches(payload["matches"])
         payload["source"] = payload.get("source") or "nexo-baseline-static"
-        payload["note"] = "Set FOOTBALL_DATA_API_KEY in GitHub Secrets to enable live match scores."
+        payload["note"] = "Enriched local feed with Arabic club names and marquee ranking."
 
     payload["updatedAt"] = now_iso
 

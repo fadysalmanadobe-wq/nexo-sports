@@ -416,9 +416,46 @@
 
 
   window.nexoRefreshAll = refreshAll;
+  function normalizeTeamKey(name) {
+    return String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+
+  function mergeMatchLists(baseList, liveList) {
+    const merged = [];
+    const seen = {};
+
+    // 1. Always keep Arab/African matches from curated baseList
+    baseList.forEach((m) => {
+      if (m.leagueId === "caf" || m.leagueId === "saudisuper") {
+        merged.push(m);
+        seen[m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn)] = true;
+      }
+    });
+
+    // 2. Add all live European matches (Arabic names + official crests + LIVE/FT scores)
+    liveList.forEach((m) => {
+      const key = m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn);
+      if (!seen[key]) {
+        merged.push(m);
+        seen[key] = true;
+      }
+    });
+
+    // 3. Keep any remaining curated matches not present in live feed
+    baseList.forEach((m) => {
+      const key = m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn);
+      if (!seen[key]) {
+        merged.push(m);
+        seen[key] = true;
+      }
+    });
+
+    return merged;
+  }
+
   window.nexoApplyLiveData = function (payload) {
     if (payload && Array.isArray(payload.matches) && payload.matches.length > 0) {
-      window.NEXO_LIVE_MATCHES = payload.matches;
+      window.NEXO_LIVE_MATCHES = mergeMatchLists(NEXO_MATCHES_PREVIEW, payload.matches);
     }
     refreshAll();
   };

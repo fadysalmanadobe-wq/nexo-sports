@@ -360,6 +360,13 @@
     "Al Ahly (EGY)": { code: "ASC", bg: "#dc2626" },
     "Raja Casablanca": { code: "RCA", bg: "#15803d" },
     "Zamalek": { code: "ZSC", bg: "#475569" },
+    "USM Alger": { code: "USM", bg: "#b91c1c" },
+    "CS Sfaxien": { code: "CSS", bg: "#3f3f46" },
+    "MC Alger": { code: "MCA", bg: "#166534" },
+    "Club Africain": { code: "CA", bg: "#dc2626" },
+    "RS Berkane": { code: "RSB", bg: "#ea580c" },
+    "Simba SC": { code: "SIM", bg: "#b91c1c" },
+    "Young Africans": { code: "YNG", bg: "#15803d" },
     "Chelsea": { code: "CHE", bg: "#1d4ed8" },
     "Aston Villa": { code: "AVL", bg: "#7c2d12" }
   };

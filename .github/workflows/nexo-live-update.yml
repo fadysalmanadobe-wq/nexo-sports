@@ -2,8 +2,8 @@ name: NEXO Live Feed Update
 
 on:
   schedule:
-    # Runs every 10 minutes automatically (free GitHub Actions tier)
-    - cron: "*/10 * * * *"
+    # Runs every 5 minutes automatically (free GitHub Actions tier)
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

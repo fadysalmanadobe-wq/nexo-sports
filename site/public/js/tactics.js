@@ -673,11 +673,101 @@
     });
   }
 
+
+  const TAC_I18N = {
+    ar: {
+      pageTitle: "NEXO | لوحة التكتيك التفاعلية وتوقعات وتصويت الجمهور",
+      navNews: "الأخبار",
+      navRomano: "مكتب رومانو",
+      navMatches: "المباريات",
+      navTactics: "لوحة التكتيك",
+      heroTitle: "لوحة التكتيك التفاعلية وتصويت الجمهور",
+      heroSub: "تحكم خطوة بخطوة في مرتدة يوفنتوس الحاسمة، صوّت على التشكيلة الأساسية وتابع التغيير فوراً على الملعب، وشارك توقعاتك للنتائج والهدافين.",
+      backHome: "رجوع للرئيسية",
+      juveTitle: "مختبر المرتدات التفاعلي: يوفنتوس 3 - 0 روما (79')",
+      autoPlay: "تشغيل تلقائي",
+      step0Title: "1. افتكاك بريمر",
+      step0Sub: "حافة منطقة الجزاء",
+      step1Title: "2. تمهيد فولتماده",
+      step1Sub: "كسر خط الوسط",
+      step2Title: "3. هدف كونسيساو",
+      step2Sub: "الدقيقة 79' (3-0)",
+      momTitle: "نبض لحظات أمس الحاسمة",
+      momHint: "اضغط على النقطة",
+      pitchTitle: "ملعب التشكيلة التفاعلي — قمة أرسنال × مانشستر يونايتد",
+      teamArsenal: "أرسنال",
+      teamUtd: "مانشستر يونايتد",
+      phaseBase: "تنظيم 4-2-3-1",
+      phaseAtk: "تحوّل هجومي 3-2-5",
+      arsIntelTitle: "تشكيلة أرسنال المتوقعة قبل الإعلان الرسمي",
+      arsIntelBadge: "غيابات مؤثرة",
+      arsIntelText: "<strong>ساكا</strong> مصاب (خارج القائمة) • <strong>زوبيمندي</strong> محل شك — مادويكي ورايس وغيماريش يعوّضون الأدوار.",
+      utdIntelTitle: "تشكيلة مانشستر يونايتد المتوقعة",
+      utdIntelBadge: "أزمة إصابات",
+      utdIntelText: "<strong>يورو، أوغارتي، باليبا، شيشكو</strong> خارج القائمة • شكوك حول دي ليخت وليساندرو وكونيا.",
+      lineupPollTitle: "صوّت على التشكيلة الأساسية — مين لازم يبدأ؟",
+      lineupPollHint: "اختيارك يحدّث الملعب مباشرة",
+      predHeading: "توقعات قمم اليوم وتصويت الجمهور (20 ديسمبر 2026)",
+      predSub: "توقّع الفائز، سجّل النتيجة الدقيقة، واختر مسجلي الأهداف المحتملين",
+      resetVotes: "تصفير أصواتي"
+    },
+    en: {
+      pageTitle: "NEXO | Interactive Tactics Lab & Fan Polls",
+      navNews: "News",
+      navRomano: "Romano Desk",
+      navMatches: "Matches",
+      navTactics: "Tactics Lab",
+      heroTitle: "Interactive Tactics Lab & Fan Polls",
+      heroSub: "Step through Juventus' decisive counter-attack, vote on the starting XI and watch the pitch update live, and submit your score & goalscorer picks.",
+      backHome: "Back to Home",
+      juveTitle: "Counter-Attack Lab: Juventus 3 - 0 AS Roma (79')",
+      autoPlay: "Auto Play",
+      step0Title: "1. Bremer Recovery",
+      step0Sub: "Edge of penalty box",
+      step1Title: "2. Woltemade Layoff",
+      step1Sub: "Midfield bypass",
+      step2Title: "3. Conceição Goal",
+      step2Sub: "79th min (3-0)",
+      momTitle: "Yesterday's Key Moments",
+      momHint: "Tap any pin",
+      pitchTitle: "Interactive Lineup Pitch — Arsenal vs Man United",
+      teamArsenal: "Arsenal",
+      teamUtd: "Man United",
+      phaseBase: "Shape 4-2-3-1",
+      phaseAtk: "Attacking 3-2-5",
+      arsIntelTitle: "Arsenal Projected XI (Pre-Official)",
+      arsIntelBadge: "Key Absences",
+      arsIntelText: "<strong>Saka</strong> injured (out) • <strong>Zubimendi</strong> doubtful — Madueke, Rice & Guimarães cover key roles.",
+      utdIntelTitle: "Man United Projected XI",
+      utdIntelBadge: "Injury Crisis",
+      utdIntelText: "<strong>Yoro, Ugarte, Baleba, Šeško</strong> out • De Ligt, Lisandro Martínez & Cunha doubtful.",
+      lineupPollTitle: "Vote on the Starting XI — Who Should Start?",
+      lineupPollHint: "Your vote updates the pitch live",
+      predHeading: "Today's Marquee Predictions & Fan Polls (20 Dec 2026)",
+      predSub: "Pick the winner, submit your exact score, and vote on expected goalscorers",
+      resetVotes: "Reset My Votes"
+    }
+  };
+
+  function applyStaticI18n() {
+    const t = TAC_I18N[state.lang] || TAC_I18N.ar;
+    document.title = t.pageTitle;
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const k = el.getAttribute("data-i18n");
+      if (t[k] !== undefined) el.textContent = t[k];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+      const k = el.getAttribute("data-i18n-html");
+      if (t[k] !== undefined) el.innerHTML = t[k];
+    });
+  }
+
   function applyLang() {
     document.documentElement.lang = state.lang;
     document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
     const btn = document.getElementById("langToggle");
     if (btn) btn.textContent = state.lang === "ar" ? "EN" : "عربي";
+    applyStaticI18n();
     renderPitch();
     renderLineupPolls();
     renderPredictions();

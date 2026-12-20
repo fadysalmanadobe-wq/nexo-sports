@@ -17,10 +17,10 @@
           <span class="nexo-brand-word">NEXO</span>
         </a>
         <ul class="nexo-nav-links">
-          <li><a href="index.html#news">الأخبار</a></li>
-          <li><a href="index.html#romano">مكتب رومانو</a></li>
-          <li><a href="index.html#matches">المباريات</a></li>
-          <li><a href="tactics.html" class="active">لوحة التكتيك</a></li>
+          <li><a href="index.html#news" data-i18n="navNews">الأخبار</a></li>
+          <li><a href="index.html#romano" data-i18n="navRomano">مكتب رومانو</a></li>
+          <li><a href="index.html#matches" data-i18n="navMatches">المباريات</a></li>
+          <li><a href="tactics.html" class="active" data-i18n="navTactics">لوحة التكتيك</a></li>
         </ul>
         <button id="langToggle" class="nexo-lang-btn" type="button">EN</button>
       </nav>
@@ -32,10 +32,10 @@
           <div class="tac-hero-card">
             <div>
               <span class="nexo-pill">NEXO TACTICS LAB • 20 DEC 2026</span>
-              <h1>لوحة التكتيك التفاعلية وتصويت الجمهور</h1>
-              <p>تحكم خطوة بخطوة في مرتدة يوفنتوس الحاسمة، صوّت على التشكيلة الأساسية وتابع التغيير فوراً على الملعب، وشارك توقعاتك للنتائج والهدافين.</p>
+              <h1 data-i18n="heroTitle">لوحة التكتيك التفاعلية وتصويت الجمهور</h1>
+              <p data-i18n="heroSub">تحكم خطوة بخطوة في مرتدة يوفنتوس الحاسمة، صوّت على التشكيلة الأساسية وتابع التغيير فوراً على الملعب، وشارك توقعاتك للنتائج والهدافين.</p>
             </div>
-            <a href="index.html" class="tac-btn tac-btn-primary" style="text-decoration:none;">رجوع للرئيسية</a>
+            <a href="index.html" class="tac-btn tac-btn-primary" style="text-decoration:none;" data-i18n="backHome">رجوع للرئيسية</a>
           </div>
         </div>
       </section>
@@ -45,22 +45,22 @@
         <div class="nexo-container tac-grid-2">
           <div class="tac-panel">
             <div class="tac-panel-head">
-              <h2>مختبر المرتدات التفاعلي: يوفنتوس 3 - 0 روما (79')</h2>
-              <button id="replayPathBtn" class="tac-btn tac-btn-primary" type="button">تشغيل تلقائي</button>
+              <h2 data-i18n="juveTitle">مختبر المرتدات التفاعلي: يوفنتوس 3 - 0 روما (79')</h2>
+              <button id="replayPathBtn" class="tac-btn tac-btn-primary" type="button" data-i18n="autoPlay">تشغيل تلقائي</button>
             </div>
 
             <div class="tac-step-bar">
               <button type="button" class="tac-step-btn active" data-step="0">
-                1. افتكاك بريمر
-                <span>حافة منطقة الجزاء</span>
+                <strong data-i18n="step0Title">1. افتكاك بريمر</strong>
+                <span data-i18n="step0Sub">حافة منطقة الجزاء</span>
               </button>
               <button type="button" class="tac-step-btn" data-step="1">
-                2. تمهيد فولتماده
-                <span>كسر خط الوسط</span>
+                <strong data-i18n="step1Title">2. تمهيد فولتماده</strong>
+                <span data-i18n="step1Sub">كسر خط الوسط</span>
               </button>
               <button type="button" class="tac-step-btn" data-step="2">
-                3. هدف كونسيساو
-                <span>الدقيقة 79' (3-0)</span>
+                <strong data-i18n="step2Title">3. هدف كونسيساو</strong>
+                <span data-i18n="step2Sub">الدقيقة 79' (3-0)</span>
               </button>
             </div>
 
@@ -102,8 +102,8 @@
 
           <div class="tac-panel">
             <div class="tac-panel-head">
-              <h2>نبض لحظات أمس الحاسمة</h2>
-              <span class="nexo-pill">اضغط على النقطة</span>
+              <h2 data-i18n="momTitle">نبض لحظات أمس الحاسمة</h2>
+              <span class="nexo-pill" data-i18n="momHint">اضغط على النقطة</span>
             </div>
             <div id="momentumList" class="tac-momentum-list"></div>
           </div>
@@ -116,14 +116,14 @@
           <div class="tac-panel">
             <div class="tac-panel-head">
               <div>
-                <h2>ملعب التشكيلة التفاعلي — قمة أرسنال × مانشستر يونايتد</h2>
+                <h2 data-i18n="pitchTitle">ملعب التشكيلة التفاعلي — قمة أرسنال × مانشستر يونايتد</h2>
                 <span id="pitchLabel" style="font-size:0.86rem;color:var(--nexo-accent);font-weight:700;"></span>
               </div>
               <div class="tac-controls">
-                <button class="tac-btn active" type="button" data-team="arsenal">أرسنال</button>
-                <button class="tac-btn" type="button" data-team="utd">مانشستر يونايتد</button>
-                <button class="tac-btn active" type="button" data-phase="base">تنظيم 4-2-3-1</button>
-                <button class="tac-btn" type="button" data-phase="attack">تحوّل هجومي 3-2-5</button>
+                <button class="tac-btn active" type="button" data-team="arsenal" data-i18n="teamArsenal">أرسنال</button>
+                <button class="tac-btn" type="button" data-team="utd" data-i18n="teamUtd">مانشستر يونايتد</button>
+                <button class="tac-btn active" type="button" data-phase="base" data-i18n="phaseBase">تنظيم 4-2-3-1</button>
+                <button class="tac-btn" type="button" data-phase="attack" data-i18n="phaseAtk">تحوّل هجومي 3-2-5</button>
               </div>
             </div>
 
@@ -131,17 +131,17 @@
             <div class="tac-intel-strip">
               <div class="tac-intel-card is-arsenal">
                 <div class="tac-intel-title">
-                  <span>تشكيلة أرسنال المتوقعة قبل الإعلان الرسمي</span>
-                  <span class="tac-intel-badge">غيابات مؤثرة</span>
+                  <span data-i18n="arsIntelTitle">تشكيلة أرسنال المتوقعة قبل الإعلان الرسمي</span>
+                  <span class="tac-intel-badge" data-i18n="arsIntelBadge">غيابات مؤثرة</span>
                 </div>
-                <div class="tac-intel-text"><strong>ساكا</strong> مصاب (خارج القائمة) • <strong>زوبيمندي</strong> محل شك — مادويكي ورايس وغيماريش يعوّضون الأدوار.</div>
+                <div class="tac-intel-text" data-i18n-html="arsIntelText"><strong>ساكا</strong> مصاب (خارج القائمة) • <strong>زوبيمندي</strong> محل شك — مادويكي ورايس وغيماريش يعوّضون الأدوار.</div>
               </div>
               <div class="tac-intel-card">
                 <div class="tac-intel-title">
-                  <span>تشكيلة مانشستر يونايتد المتوقعة</span>
-                  <span class="tac-intel-badge">أزمة إصابات</span>
+                  <span data-i18n="utdIntelTitle">تشكيلة مانشستر يونايتد المتوقعة</span>
+                  <span class="tac-intel-badge" data-i18n="utdIntelBadge">أزمة إصابات</span>
                 </div>
-                <div class="tac-intel-text"><strong>يورو، أوغارتي، باليبا، شيشكو</strong> خارج القائمة • شكوك حول دي ليخت وليساندرو وكونيا.</div>
+                <div class="tac-intel-text" data-i18n-html="utdIntelText"><strong>يورو، أوغارتي، باليبا، شيشكو</strong> خارج القائمة • شكوك حول دي ليخت وليساندرو وكونيا.</div>
               </div>
             </div>
 
@@ -153,8 +153,8 @@
             <!-- LIVE LINEUP VOTING BATTLES -->
             <div class="tac-lineup-polls">
               <div class="tac-lineup-polls-head">
-                <h3>صوّت على التشكيلة الأساسية — مين لازم يبدأ؟</h3>
-                <span class="nexo-pill">اختيارك يحدّث الملعب مباشرة</span>
+                <h3 data-i18n="lineupPollTitle">صوّت على التشكيلة الأساسية — مين لازم يبدأ؟</h3>
+                <span class="nexo-pill" data-i18n="lineupPollHint">اختيارك يحدّث الملعب مباشرة</span>
               </div>
               <div id="lineupPolls" class="tac-lineup-grid"></div>
             </div>
@@ -167,12 +167,12 @@
         <div class="nexo-container">
           <div class="nexo-section-head tac-poll-toolbar">
             <div>
-              <h2 class="nexo-section-title">توقعات قمم اليوم وتصويت الجمهور (20 ديسمبر 2026)</h2>
-              <p class="nexo-section-sub">توقّع الفائز، سجّل النتيجة الدقيقة، واختر مسجلي الأهداف المحتملين</p>
+              <h2 class="nexo-section-title" data-i18n="predHeading">توقعات قمم اليوم وتصويت الجمهور (20 ديسمبر 2026)</h2>
+              <p class="nexo-section-sub" data-i18n="predSub">توقّع الفائز، سجّل النتيجة الدقيقة، واختر مسجلي الأهداف المحتملين</p>
             </div>
             <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;">
               <span id="voteSyncNote" class="tac-demo-note">حفظ محلي على متصفحك • فعّل Firestore لأصوات الجمهور المباشرة</span>
-              <button id="resetVotesBtn" class="tac-btn" type="button">تصفير أصواتي</button>
+              <button id="resetVotesBtn" class="tac-btn" type="button" data-i18n="resetVotes">تصفير أصواتي</button>
             </div>
           </div>
           <div id="predGrid" class="tac-pred-grid"></div>

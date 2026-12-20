@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXO | نيكسو — الأخبار الرياضية ومكتب رومانو وجدول المباريات</title>
+    <meta
+      name="description"
+      content="منصة نيكسو الرياضية: أبرز أخبار الكرة العالمية والعربية، مكتب رومانو لسوق الانتقالات، وجدول مباريات أمس واليوم وغداً بتوقيت بلدك التلقائي."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/logo/nexo-logo.svg" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="nexo-header">
+      <nav class="nexo-container nexo-nav" aria-label="Main navigation">
+        <a href="#" class="nexo-brand" dir="ltr" aria-label="NEXO Home">
+          <img class="nexo-brand-logo" src="assets/logo/nexo-mark-official.png" alt="NEXO Official Logo" />
+          <span class="nexo-brand-word">NEXO</span>
+        </a>
+
+        <ul class="nexo-nav-links">
+          <li><a href="#news" class="active" data-i18n="navNews">الأخبار</a></li>
+          <li><a href="#romano" data-i18n="navRomano">مكتب رومانو</a></li>
+          <li><a href="#matches" data-i18n="navMatches">المباريات</a></li>
+          <li><a href="tactics.html">لوحة التكتيك</a></li>
+        </ul>
+
+        <button id="langToggle" class="nexo-lang-btn" type="button" aria-label="Switch language">
+          <span data-i18n="langBtn">EN</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="nexo-ticker-bar">
+      <div class="nexo-container nexo-ticker-inner">
+        <span class="nexo-ticker-label" data-i18n="tickerLabel">آخر الأخبار</span>
+        <div id="tickerTrack" class="nexo-ticker-track"></div>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. NEWS SECTION FIRST -->
+      <section id="news" class="nexo-section">
+        <div class="nexo-container">
+          <div class="nexo-section-head">
+            <div>
+              <h2 class="nexo-section-title" data-i18n="newsHeading">أبرز الأخبار الرياضية</h2>
+              <p class="nexo-section-sub" data-i18n="newsSub">
+                تغطية شاملة لنتائج أمس وأخبار اليوم في أوروبا والعرب وأفريقيا
+              </p>
+            </div>
+          </div>
+
+          <div id="newsHeroGrid" class="nexo-news-hero-grid"></div>
+          <div id="newsRowGrid" class="nexo-news-row"></div>
+        </div>
+      </section>
+
+      <!-- 2. ROMANO DESK -->
+      <section id="romano" class="nexo-section">
+        <div class="nexo-container">
+          <div class="nexo-section-head">
+            <div>
+              <h2 class="nexo-section-title" data-i18n="romanoHeading">مكتب رومانو</h2>
+              <p class="nexo-section-sub" data-i18n="romanoSub">
+                آخر تحديثات سوق الانتقالات من فابريزيو رومانو مع تمييز الرسمي عن المحادثات الأولية
+              </p>
+            </div>
+          </div>
+          <div class="nexo-romano-banner">
+            <div>
+              <span class="nexo-pill">MARKET RADAR • فابريزيو رومانو</span>
+              <h3 style="margin:0.55rem 0 0.25rem;font-size:1.28rem;font-weight:900;color:#fafafa;">مكتب رومانو — متابعة سوق الانتقالات</h3>
+              <p style="margin:0;color:#d4d4d8;font-size:0.88rem;">تمييز واضح بين الصفقة المؤكدة والاستفسارات الأولية بدون أخبار مزيّفة.</p>
+            </div>
+          </div>
+          <div id="romanoGrid" class="nexo-romano-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. MATCHES CENTER AFTER NEWS -->
+      <section id="matches" class="nexo-section">
+        <div class="nexo-container">
+          <div class="nexo-section-head">
+            <div>
+              <h2 class="nexo-section-title" data-i18n="matchesHeading">جدول المباريات والنتائج</h2>
+              <p class="nexo-section-sub" data-i18n="matchesSub">
+                نتائج أمس (19 ديسمبر)، مباريات اليوم (20 ديسمبر)، وغداً (21 ديسمبر) بتوقيت بلدك التلقائي
+              </p>
+            </div>
+          </div>
+
+          <div class="nexo-matches-panel">
+            <div class="nexo-matches-toolbar">
+              <div class="nexo-day-tabs" role="tablist" aria-label="Match day filter">
+                <button class="nexo-day-tab" type="button" data-day="yesterday" data-i18n="tabYesterday">
+                  أمس — النتائج
+                </button>
+                <button class="nexo-day-tab active" type="button" data-day="today" data-i18n="tabToday">
+                  اليوم
+                </button>
+                <button class="nexo-day-tab" type="button" data-day="tomorrow" data-i18n="tabTomorrow">
+                  غداً
+                </button>
+              </div>
+
+              <div class="nexo-controls-right">
+                <div class="nexo-sort-toggle" aria-label="Sort matches">
+                  <button class="nexo-sort-btn active" type="button" data-sort="importance" data-i18n="sortImportance">
+                    الأهم
+                  </button>
+                  <button class="nexo-sort-btn" type="button" data-sort="time" data-i18n="sortTime">
+                    الوقت
+                  </button>
+                </div>
+
+                <label class="nexo-tz-box" for="tzSelect">
+                  <span data-i18n="tzLabel">توقيتك:</span>
+                  <select id="tzSelect" class="nexo-tz-select">
+                    <option value="auto">Auto</option>
+                    <option value="America/Sao_Paulo">Brazil (Sao Paulo)</option>
+                    <option value="Europe/London">London</option>
+                    <option value="Asia/Riyadh">Riyadh</option>
+                    <option value="Africa/Cairo">Cairo</option>
+                    <option value="Asia/Tokyo">Tokyo</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div id="leagueFilters" class="nexo-league-filters" aria-label="Leagues filter"></div>
+            <div id="matchesSummary" class="nexo-matches-summary"></div>
+            <div id="matchesList" class="nexo-matches-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- News Reader Modal -->
+    <div id="articleModal" class="nexo-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="nexo-modal">
+        <div class="nexo-modal-head">
+          <div>
+            <span id="modalTag" class="nexo-pill"></span>
+            <h3 id="modalTitle" style="margin: 0.65rem 0 0.25rem; font-size: 1.32rem;"></h3>
+            <span id="modalDate" class="nexo-news-date"></span>
+          </div>
+          <button id="modalCloseBtn" class="nexo-close-btn" type="button" aria-label="Close">×</button>
+        </div>
+        <p id="modalBody" style="color: var(--nexo-text-secondary); line-height: 1.85; margin: 0;"></p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="nexo-footer">
+      <div class="nexo-container nexo-footer-inner">
+        <div class="nexo-footer-brand">
+          <img src="assets/logo/nexo-logo-official.png" alt="NEXO Official Logo" />
+          <span class="nexo-footer-note" data-i18n="footerNote">
+            جميع الحقوق محفوظة © 2026 NEXO — تغطية رياضية موثقة.
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/matches-data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/live-sync.js"></script>
+  </body>
+</html>

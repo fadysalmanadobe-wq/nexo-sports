@@ -1,0 +1,25 @@
+/* Romano Transfer Desk Cards */
+.nexo-romano-card {
+  background: var(--nexo-surface);
+  border: 1px solid var(--nexo-border);
+  border-inline-start: 3px solid var(--nexo-accent);
+  border-radius: var(--nexo-radius-lg);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.nexo-romano-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.nexo-romano-src {
+  font-size: 0.75rem;
+  color: var(--nexo-text-muted);
+  font-family: "Inter", sans-serif;
+}

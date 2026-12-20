@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="NEXO Logo">
+  <!-- خلفية داكنة اختيارية (احذف هذا السطر إذا أردت خلفية شفافة) -->
+  <rect width="512" height="512" fill="#0E0E10" />
+
+  <!-- الإطار الدائري (دائرة منتصف الملعب) -->
+  <circle cx="256" cy="210" r="126" fill="none" stroke="#F4F4F5" stroke-width="24" />
+
+  <!-- شريط حرف N الذهبي العنبري الانسيابي -->
+  <path d="M 164 294 C 194 210, 212 146, 240 146 C 268 146, 272 274, 300 274 C 328 274, 344 196, 360 126"
+        fill="none" stroke="#F59E0B" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- اسم العلامة التجارية NEXO -->
+  <text x="256" y="426"
+        text-anchor="middle"
+        font-family="Inter, Montserrat, system-ui, -apple-system, sans-serif"
+        font-size="78"
+        font-weight="800"
+        letter-spacing="10"
+        fill="#F4F4F5">NEXO</text>
+</svg>

@@ -1,0 +1,863 @@
+/* NEXO Tactics Lab — Signature Interactive Broadcast Edition */
+
+.tac-hero {
+  padding-block: 1.6rem 1rem;
+}
+
+.tac-hero-card {
+  background:
+    linear-gradient(120deg, rgba(14, 14, 16, 0.94) 0%, rgba(14, 14, 16, 0.65) 65%, rgba(245, 158, 11, 0.16) 100%),
+    url("../assets/images/romano-desk.jpg") center / cover no-repeat;
+  border: 1px solid rgba(245, 158, 11, 0.36);
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.tac-hero h1 {
+  margin: 0.55rem 0 0.35rem;
+  font-size: clamp(1.45rem, 2.7vw, 2.15rem);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.tac-hero p {
+  margin: 0;
+  color: var(--nexo-text-secondary);
+  max-width: 62ch;
+}
+
+.tac-grid-2 {
+  display: grid;
+  grid-template-columns: 1.38fr 1fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.tac-panel {
+  background: var(--nexo-surface);
+  border: 1px solid var(--nexo-border);
+  border-radius: 18px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tac-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tac-panel-head h2 {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 900;
+}
+
+.tac-controls {
+  display: inline-flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.tac-btn {
+  background: #101014;
+  color: var(--nexo-text-secondary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 8px;
+  padding: 0.44rem 0.9rem;
+  font-family: inherit;
+  font-size: 0.83rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.tac-btn:hover {
+  border-color: rgba(245, 158, 11, 0.58);
+  color: var(--nexo-text-primary);
+}
+
+.tac-btn.active,
+.tac-btn-primary {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+  border-color: var(--nexo-accent);
+}
+
+/* ---------- Interactive Stepper & Transition Lab ---------- */
+.tac-step-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.tac-step-btn {
+  background: #101014;
+  color: var(--nexo-text-secondary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.tac-step-btn span {
+  display: block;
+  font-size: 0.7rem;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+.tac-step-btn.active {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: var(--nexo-accent);
+  color: var(--nexo-accent);
+}
+
+.tac-svg-wrap {
+  background: #0d1214;
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+}
+
+.tac-svg-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tac-pass-seg {
+  fill: none;
+  stroke: rgba(245, 158, 11, 0.22);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-dasharray: 8 8;
+  transition: stroke 0.3s ease;
+}
+
+.tac-pass-seg.is-active {
+  stroke: #f59e0b;
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  animation: drawSeg 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes drawSeg {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.tac-ball-marker {
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.9));
+}
+
+.tac-pulse-ring {
+  fill: none;
+  stroke: #f59e0b;
+  stroke-width: 2.5;
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: pulseGoal 1.6s ease-out infinite;
+}
+
+@keyframes pulseGoal {
+  0% { transform: scale(0.8); opacity: 0.95; }
+  100% { transform: scale(2.15); opacity: 0; }
+}
+
+.tac-step-caption {
+  background: #101014;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-inline-start: 4px solid var(--nexo-accent);
+  border-radius: 10px;
+  padding: 0.78rem 1rem;
+  font-size: 0.88rem;
+  color: var(--nexo-text-primary);
+  line-height: 1.55;
+}
+
+/* ---------- Prominent Top Injuries & Lineup Status Bar ---------- */
+.tac-intel-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.tac-intel-card {
+  background: #101014;
+  border: 1px solid rgba(239, 68, 68, 0.34);
+  border-inline-start: 4px solid #ef4444;
+  border-radius: 12px;
+  padding: 0.78rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.tac-intel-card.is-arsenal {
+  border-color: rgba(245, 158, 11, 0.4);
+  border-inline-start-color: var(--nexo-accent);
+}
+
+.tac-intel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 900;
+  color: var(--nexo-text-primary);
+}
+
+.tac-intel-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.18);
+  color: #fca5a5;
+}
+
+.tac-intel-card.is-arsenal .tac-intel-badge {
+  background: rgba(245, 158, 11, 0.18);
+  color: var(--nexo-accent);
+}
+
+.tac-intel-text {
+  font-size: 0.8rem;
+  color: var(--nexo-text-secondary);
+}
+
+/* ---------- Signature Broadcast Pitch (Bigger, Richer, Tighter) ---------- */
+.tac-pitch-frame {
+  max-width: 880px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.tac-pitch {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9.2;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.022) 0%,
+      rgba(255, 255, 255, 0.022) 10%,
+      transparent 10%,
+      transparent 20%
+    ),
+    radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.09) 0%, transparent 45%),
+    linear-gradient(180deg, #141a1d 0%, #0e1316 100%);
+  border: 2px solid rgba(250, 250, 250, 0.22);
+  border-radius: 16px;
+  overflow: hidden;
+  direction: ltr;
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.65);
+}
+
+.tac-pitch-line-mid {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(250, 250, 250, 0.18);
+}
+
+.tac-pitch-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 118px;
+  height: 118px;
+  transform: translate(-50%, -50%);
+  border: 2px solid rgba(250, 250, 250, 0.18);
+  border-radius: 50%;
+}
+
+.tac-pitch-box-l,
+.tac-pitch-box-r {
+  position: absolute;
+  top: 20%;
+  width: 15%;
+  height: 60%;
+  border: 2px solid rgba(250, 250, 250, 0.18);
+}
+
+.tac-pitch-box-l { left: -2px; border-left: none; }
+.tac-pitch-box-r { right: -2px; border-right: none; }
+
+.tac-player {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: left 0.72s cubic-bezier(0.22, 1, 0.36, 1), top 0.72s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s ease;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.tac-player:hover {
+  z-index: 8;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.tac-player-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: "Inter", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 900;
+  color: #0e0e10;
+  background: linear-gradient(145deg, #fbbf24 0%, #d97706 100%);
+  border: 2.5px solid #fafafa;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+.tac-player.is-key .tac-player-dot {
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.35), 0 6px 20px rgba(0, 0, 0, 0.75);
+}
+
+.tac-player.is-utd .tac-player-dot {
+  background: linear-gradient(145deg, #ef4444 0%, #991b1b 100%);
+  color: #fafafa;
+}
+
+.tac-player.is-utd.is-key .tac-player-dot {
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.38), 0 6px 20px rgba(0, 0, 0, 0.75);
+}
+
+.tac-player-name {
+  background: rgba(14, 14, 16, 0.92);
+  color: #fafafa;
+  border: 1px solid rgba(250, 250, 250, 0.14);
+  font-family: "Inter", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.tac-role-bar {
+  text-align: center;
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--nexo-accent);
+  font-weight: 700;
+  min-height: 1.4em;
+}
+
+/* ---------- Lineup Battle Voting (Below Pitch) ---------- */
+.tac-lineup-polls {
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--nexo-border);
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tac-lineup-polls-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.tac-lineup-polls-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.tac-lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.tac-duel-card {
+  background: #101014;
+  border: 1px solid var(--nexo-border);
+  border-radius: 12px;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.tac-duel-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--nexo-accent);
+}
+
+.tac-duel-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.tac-duel-btn {
+  background: #17171d;
+  color: var(--nexo-text-primary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 8px;
+  padding: 0.52rem 0.55rem;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  text-align: center;
+}
+
+.tac-duel-btn:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+}
+
+.tac-duel-btn.is-voted {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: var(--nexo-accent);
+  color: var(--nexo-accent);
+}
+
+.tac-duel-btn span {
+  display: block;
+  font-size: 0.68rem;
+  opacity: 0.78;
+  margin-top: 2px;
+}
+
+.tac-duel-bar {
+  height: 7px;
+  border-radius: 999px;
+  background: #23232c;
+  overflow: hidden;
+  display: flex;
+}
+
+.tac-duel-bar-a {
+  background: var(--nexo-accent);
+  height: 100%;
+  transition: width 0.35s ease;
+}
+
+.tac-duel-bar-b {
+  background: #3f3f46;
+  height: 100%;
+  transition: width 0.35s ease;
+}
+
+.tac-duel-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--nexo-text-secondary);
+}
+
+/* ---------- Match Momentum Timeline ---------- */
+.tac-momentum-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.tac-momentum-row {
+  background: #101014;
+  border: 1px solid var(--nexo-border);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.tac-momentum-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.tac-timeline-bar {
+  position: relative;
+  height: 9px;
+  background: #23232c;
+  border-radius: 999px;
+  margin-block: 0.75rem 0.55rem;
+  direction: ltr;
+}
+
+.tac-timeline-fill {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.14) 0%, rgba(245, 158, 11, 0.5) 100%);
+}
+
+.tac-event-pin {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--nexo-accent);
+  border: 2px solid #0e0e10;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.tac-event-pin:hover {
+  transform: translate(-50%, -50%) scale(1.3);
+}
+
+.tac-event-pin.is-red {
+  background: #ef4444;
+  border-radius: 3px;
+}
+
+.tac-event-note {
+  font-size: 0.82rem;
+  color: var(--nexo-text-secondary);
+  min-height: 1.3em;
+}
+
+/* ---------- Unambiguous Predictions Scoreboard & Interactive Voting ---------- */
+.tac-poll-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tac-demo-note {
+  font-size: 0.76rem;
+  color: var(--nexo-text-secondary);
+  background: #101014;
+  border: 1px dashed rgba(245, 158, 11, 0.42);
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+}
+
+.tac-pred-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.tac-pred-card {
+  background: var(--nexo-surface);
+  border: 1px solid var(--nexo-border);
+  border-top: 3px solid var(--nexo-accent);
+  border-radius: 16px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.tac-scoreboard {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.55rem;
+  background: #0e0e12;
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  border-radius: 12px;
+  padding: 0.72rem 0.6rem;
+}
+
+.tac-sb-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.32rem;
+  text-align: center;
+}
+
+.tac-sb-name {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--nexo-text-primary);
+  line-height: 1.25;
+}
+
+.tac-sb-score {
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--nexo-accent);
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 8px;
+  min-width: 44px;
+  padding: 0.15rem 0.5rem;
+  line-height: 1.2;
+}
+
+.tac-sb-vs {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--nexo-text-muted);
+}
+
+.tac-vote-block {
+  background: #101014;
+  border: 1px solid var(--nexo-border);
+  border-radius: 12px;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.tac-vote-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--nexo-text-primary);
+}
+
+.tac-vote-count {
+  font-size: 0.7rem;
+  color: var(--nexo-text-secondary);
+  font-weight: 600;
+}
+
+/* Outcome Vote Options */
+.tac-outcome-opts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.tac-outcome-btn {
+  background: #18181f;
+  color: var(--nexo-text-secondary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 8px;
+  padding: 0.48rem 0.35rem;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tac-outcome-btn:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+  color: var(--nexo-text-primary);
+}
+
+.tac-outcome-btn.is-voted {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: var(--nexo-accent);
+  color: var(--nexo-accent);
+}
+
+.tac-outcome-pct {
+  font-family: "Inter", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 900;
+}
+
+.tac-mini-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: #23232c;
+  overflow: hidden;
+  display: flex;
+}
+
+.tac-mini-seg-home { background: #f59e0b; height: 100%; transition: width 0.35s ease; }
+.tac-mini-seg-draw { background: #71717a; height: 100%; transition: width 0.35s ease; }
+.tac-mini-seg-away { background: #ef4444; height: 100%; transition: width 0.35s ease; }
+
+/* Exact Score Picker */
+.tac-picker-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tac-picker-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.tac-picker-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--nexo-text-secondary);
+  text-align: center;
+}
+
+.tac-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: #18181f;
+  border: 1px solid var(--nexo-border);
+  border-radius: 8px;
+  padding: 0.2rem;
+}
+
+.tac-stepper button {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: none;
+  background: #24242e;
+  color: #fafafa;
+  font-size: 0.95rem;
+  font-weight: 900;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.tac-stepper button:hover {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+}
+
+.tac-stepper span {
+  min-width: 20px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 900;
+  color: var(--nexo-accent);
+}
+
+.tac-score-submit {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 158, 11, 0.55);
+  background: rgba(245, 158, 11, 0.14);
+  color: var(--nexo-accent);
+  padding: 0.44rem 0.7rem;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.tac-score-submit:hover,
+.tac-score-submit.is-saved {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+}
+
+.tac-score-saved {
+  font-size: 0.74rem;
+  color: #86efac;
+  text-align: center;
+  min-height: 1.15em;
+}
+
+/* Goalscorers Multi-Select Chips */
+.tac-scorer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tac-scorer-chip {
+  background: #18181f;
+  color: var(--nexo-text-secondary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 999px;
+  padding: 0.34rem 0.68rem;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.tac-scorer-chip:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+  color: var(--nexo-text-primary);
+}
+
+.tac-scorer-chip.is-picked {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: var(--nexo-accent);
+  color: var(--nexo-accent);
+}
+
+.tac-scorer-chip small {
+  font-family: "Inter", sans-serif;
+  font-size: 0.68rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 960px) {
+  .tac-grid-2,
+  .tac-pred-grid,
+  .tac-intel-strip,
+  .tac-lineup-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tac-player-dot {
+    width: 34px;
+    height: 34px;
+    font-size: 0.76rem;
+  }
+  .tac-player-name {
+    font-size: 0.6rem;
+    padding: 1px 4px;
+  }
+  .tac-step-bar {
+    grid-template-columns: 1fr;
+  }
+}

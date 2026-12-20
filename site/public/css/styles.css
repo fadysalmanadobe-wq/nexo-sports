@@ -1,0 +1,918 @@
+/* NEXO Sports — Flagship Dark Editorial Newsroom Stylesheet */
+
+/* Solid, seamless header so nothing clashes with the #0E0E10 logo */
+.nexo-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #0e0e10;
+  border-bottom: 1px solid rgba(250, 250, 250, 0.09);
+}
+
+.nexo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 76px;
+}
+
+.nexo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--nexo-text-primary);
+  flex-shrink: 0;
+}
+
+.nexo-brand-logo {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  display: block;
+}
+
+.nexo-brand-word {
+  font-family: "Montserrat", "Inter", system-ui, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  color: #fafafa;
+  line-height: 1;
+}
+
+.nexo-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nexo-nav-links a {
+  color: var(--nexo-text-secondary);
+  text-decoration: none;
+  font-size: 0.96rem;
+  font-weight: 700;
+  padding-block: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nexo-nav-links a:hover,
+.nexo-nav-links a.active {
+  color: var(--nexo-accent);
+  border-bottom-color: var(--nexo-accent);
+}
+
+.nexo-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #1a1a20;
+  color: var(--nexo-text-primary);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: 999px;
+  padding: 0.42rem 1rem;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.nexo-lang-btn:hover {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+}
+
+/* Breaking News Ticker Bar */
+.nexo-ticker-bar {
+  background: linear-gradient(90deg, #16161c 0%, #1d1912 50%, #16161c 100%);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+  overflow: hidden;
+}
+
+.nexo-ticker-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: 42px;
+}
+
+.nexo-ticker-label {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+  font-size: 0.74rem;
+  font-weight: 900;
+  padding: 0.22rem 0.65rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nexo-ticker-track {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--nexo-text-secondary);
+  white-space: nowrap;
+}
+
+.nexo-ticker-track::-webkit-scrollbar {
+  display: none;
+}
+
+.nexo-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.nexo-ticker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--nexo-accent);
+  flex-shrink: 0;
+}
+
+/* Shared Pills & Section Titles */
+.nexo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: rgba(245, 158, 11, 0.14);
+  color: var(--nexo-accent);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 999px;
+  padding: 0.22rem 0.72rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.nexo-section {
+  padding-block: 1.9rem;
+}
+
+.nexo-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.15rem;
+}
+
+.nexo-section-title {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.3vw, 1.8rem);
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.nexo-section-title::before {
+  content: "";
+  width: 6px;
+  height: 1.1em;
+  border-radius: 3px;
+  background: var(--nexo-accent);
+  flex-shrink: 0;
+}
+
+.nexo-section-sub {
+  margin: 0.2rem 0 0;
+  color: var(--nexo-text-muted);
+  font-size: 0.9rem;
+}
+
+/* Editorial Top News Layout (Lead + 2 Side + 4 Grid) */
+.nexo-news-hero-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.nexo-lead-card {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(14, 14, 16, 0.14) 0%, rgba(14, 14, 16, 0.62) 55%, rgba(14, 14, 16, 0.96) 100%),
+    url("../assets/images/hero-stadium.jpg") center / cover no-repeat;
+  border: 1px solid rgba(245, 158, 11, 0.36);
+  border-radius: 18px;
+  padding: 2rem;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.nexo-lead-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--nexo-accent);
+}
+
+.nexo-lead-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.nexo-lead-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+  font-weight: 900;
+  line-height: 1.28;
+  color: var(--nexo-text-primary);
+}
+
+.nexo-lead-excerpt {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--nexo-text-secondary);
+  max-width: 62ch;
+}
+
+.nexo-side-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.nexo-side-card {
+  flex: 1;
+  background: linear-gradient(145deg, #191921 0%, #121216 100%);
+  border: 1px solid rgba(250, 250, 250, 0.09);
+  border-inline-start: 4px solid var(--nexo-accent);
+  border-radius: 16px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.55rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.nexo-side-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 158, 11, 0.55);
+}
+
+.nexo-side-card h3 {
+  margin: 0.35rem 0 0;
+  font-size: 1.14rem;
+  font-weight: 800;
+  line-height: 1.38;
+}
+
+.nexo-side-card p {
+  margin: 0;
+  font-size: 0.87rem;
+  color: var(--nexo-text-secondary);
+}
+
+.nexo-news-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.nexo-mini-news-card {
+  background: var(--nexo-surface);
+  border: 1px solid var(--nexo-border);
+  border-radius: 14px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.nexo-mini-news-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.nexo-mini-news-card h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.42;
+}
+
+.nexo-mini-news-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--nexo-text-secondary);
+  flex: 1;
+}
+
+.nexo-news-date {
+  font-size: 0.76rem;
+  color: var(--nexo-text-muted);
+}
+
+.nexo-read-link {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--nexo-accent);
+}
+
+/* Romano Desk */
+.nexo-romano-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.nexo-romano-card {
+  background: linear-gradient(155deg, #1b1812 0%, #15151a 65%);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-top: 3px solid var(--nexo-accent);
+  border-radius: 14px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.nexo-romano-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.nexo-romano-src {
+  font-size: 0.74rem;
+  color: var(--nexo-text-muted);
+}
+
+.nexo-romano-card h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.nexo-romano-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--nexo-text-secondary);
+}
+
+/* Matches Center */
+.nexo-matches-panel {
+  background: var(--nexo-surface);
+  border: 1px solid var(--nexo-border);
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+
+.nexo-matches-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--nexo-border);
+}
+
+.nexo-day-tabs {
+  display: inline-flex;
+  background: var(--nexo-bg);
+  border: 1px solid var(--nexo-border);
+  border-radius: 12px;
+  padding: 0.25rem;
+  gap: 0.25rem;
+}
+
+.nexo-day-tab {
+  background: transparent;
+  color: var(--nexo-text-secondary);
+  border: none;
+  border-radius: 9px;
+  padding: 0.52rem 1rem;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nexo-day-tab.active {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+}
+
+.nexo-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.nexo-sort-toggle {
+  display: inline-flex;
+  background: var(--nexo-bg);
+  border: 1px solid var(--nexo-border);
+  border-radius: 9px;
+  padding: 0.2rem;
+  gap: 0.2rem;
+}
+
+.nexo-sort-btn {
+  background: transparent;
+  color: var(--nexo-text-secondary);
+  border: none;
+  border-radius: 7px;
+  padding: 0.4rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nexo-sort-btn.active {
+  background: #23232b;
+  color: var(--nexo-accent);
+}
+
+.nexo-tz-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--nexo-bg);
+  border: 1px solid var(--nexo-border);
+  border-radius: 9px;
+  padding: 0.36rem 0.65rem;
+  font-size: 0.8rem;
+  color: var(--nexo-text-secondary);
+}
+
+.nexo-tz-select {
+  background: transparent;
+  color: var(--nexo-text-primary);
+  border: none;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+}
+
+.nexo-tz-select option {
+  background: var(--nexo-surface);
+  color: var(--nexo-text-primary);
+}
+
+.nexo-league-filters {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.nexo-league-pill {
+  flex: 0 0 auto;
+  background: var(--nexo-bg);
+  color: var(--nexo-text-secondary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 999px;
+  padding: 0.38rem 0.85rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nexo-league-pill.active {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: var(--nexo-accent);
+  color: var(--nexo-accent);
+}
+
+.nexo-matches-summary {
+  font-size: 0.82rem;
+  color: var(--nexo-text-muted);
+  margin-bottom: 0.8rem;
+}
+
+.nexo-matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.nexo-match-row {
+  display: grid;
+  grid-template-columns: 170px 1fr 130px;
+  align-items: center;
+  gap: 1rem;
+  background: #101014;
+  border: 1px solid var(--nexo-border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  transition: border-color 0.15s ease;
+}
+
+.nexo-match-row:hover {
+  border-color: rgba(245, 158, 11, 0.42);
+}
+
+.nexo-match-row.is-hot {
+  border-inline-start: 3px solid var(--nexo-accent);
+}
+
+.nexo-match-league-name {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.nexo-match-round {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--nexo-text-muted);
+}
+
+.nexo-match-fixture {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nexo-team {
+  font-size: 0.96rem;
+  font-weight: 800;
+}
+
+.nexo-team-home {
+  text-align: end;
+}
+
+.nexo-team-away {
+  text-align: start;
+}
+
+.nexo-score-box {
+  min-width: 92px;
+  text-align: center;
+  background: #191920;
+  border: 1px solid var(--nexo-border);
+  border-radius: 8px;
+  padding: 0.36rem 0.65rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 900;
+  font-size: 0.98rem;
+  color: var(--nexo-text-primary);
+}
+
+.nexo-score-box.is-time {
+  color: var(--nexo-accent);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.nexo-day-shift {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--nexo-text-muted);
+}
+
+.nexo-match-status-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.nexo-status-badge {
+  font-size: 0.74rem;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.18rem 0.6rem;
+}
+
+.nexo-status-ft {
+  background: rgba(212, 212, 216, 0.12);
+  color: var(--nexo-text-secondary);
+}
+
+.nexo-status-upcoming {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--nexo-accent);
+}
+
+.nexo-importance-tag {
+  font-size: 0.72rem;
+  color: var(--nexo-accent);
+  font-weight: 700;
+}
+
+.nexo-empty-state {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--nexo-text-muted);
+}
+
+/* Modal */
+.nexo-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.nexo-modal-backdrop.open {
+  display: flex;
+}
+
+.nexo-modal {
+  background: var(--nexo-surface);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  border-radius: 16px;
+  width: min(100%, 680px);
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 1.6rem;
+}
+
+.nexo-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.nexo-close-btn {
+  background: var(--nexo-bg);
+  color: var(--nexo-text-primary);
+  border: 1px solid var(--nexo-border);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 1.15rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Footer */
+.nexo-footer {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--nexo-border);
+  background: #0e0e10;
+  padding-block: 1.75rem;
+}
+
+.nexo-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nexo-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nexo-footer-brand img {
+  width: 68px;
+  height: 68px;
+}
+
+.nexo-footer-note {
+  font-size: 0.85rem;
+  color: var(--nexo-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .nexo-news-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nexo-news-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nexo-romano-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nexo-match-row {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .nexo-match-status-col {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .nexo-nav-links {
+    display: none;
+  }
+
+  .nexo-news-row {
+    grid-template-columns: 1fr;
+  }
+
+  .nexo-lead-card {
+    padding: 1.35rem;
+    min-height: 250px;
+  }
+}
+
+/* Visual Banner & Club Color Chips */
+.nexo-romano-banner {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  background:
+    linear-gradient(90deg, rgba(14, 14, 16, 0.92) 0%, rgba(14, 14, 16, 0.58) 55%, rgba(14, 14, 16, 0.25) 100%),
+    url("../assets/images/romano-desk.jpg") center / cover no-repeat;
+  padding: 1.7rem 1.85rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nexo-side-card-visual {
+  background:
+    linear-gradient(180deg, rgba(14, 14, 16, 0.34) 0%, rgba(14, 14, 16, 0.94) 100%),
+    url("../assets/images/crowd-night.jpg") center / cover no-repeat !important;
+}
+
+.nexo-club-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-family: "Inter", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 900;
+  color: #fafafa;
+  border: 1.5px solid rgba(250, 250, 250, 0.25);
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+.nexo-team-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nexo-team-wrap-home {
+  justify-content: flex-end;
+}
+
+.nexo-team-wrap-away {
+  justify-content: flex-start;
+}
+
+.nexo-club-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+.nexo-match-fixture > * {
+  min-width: 0;
+}
+
+/* ---------- Live Auto-Sync Status Strip ---------- */
+.nexo-live-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.65rem;
+  padding: 0.48rem 0.9rem;
+  background: #141418;
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 10px;
+  font-size: 0.78rem;
+}
+
+.nexo-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 800;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(113, 113, 122, 0.2);
+  color: #e4e4e7;
+}
+
+.nexo-live-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a1a1aa;
+}
+
+.nexo-live-badge.is-live {
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+}
+
+.nexo-live-badge.is-live::before {
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.28);
+}
+
+.nexo-live-badge.is-syncing {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+.nexo-live-badge.is-syncing::before {
+  background: #f59e0b;
+}
+
+.nexo-live-badge.is-error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.nexo-live-badge.is-error::before {
+  background: #ef4444;
+}
+
+.nexo-live-meta {
+  color: var(--nexo-text-secondary);
+  flex: 1;
+}
+
+.nexo-live-refresh {
+  background: #1c1c22;
+  color: var(--nexo-accent);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: 7px;
+  padding: 0.26rem 0.72rem;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.nexo-live-refresh:hover {
+  background: var(--nexo-accent);
+  color: #0e0e10;
+}
+
+.nexo-status-live {
+  background: rgba(239, 68, 68, 0.22);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.5);
+}
+
+.nexo-match-row.is-live {
+  border-color: rgba(239, 68, 68, 0.45);
+}

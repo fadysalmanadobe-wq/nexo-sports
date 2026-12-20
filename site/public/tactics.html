@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXO | لوحة التكتيك التفاعلية وتوقعات وتصويت الجمهور</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo/nexo-logo.svg" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/tactics.css" />
+  </head>
+  <body>
+    <header class="nexo-header">
+      <nav class="nexo-container nexo-nav" aria-label="Main navigation">
+        <a href="index.html" class="nexo-brand" dir="ltr">
+          <img class="nexo-brand-logo" src="assets/logo/nexo-mark-official.png" alt="NEXO Official Logo" />
+          <span class="nexo-brand-word">NEXO</span>
+        </a>
+        <ul class="nexo-nav-links">
+          <li><a href="index.html#news">الأخبار</a></li>
+          <li><a href="index.html#romano">مكتب رومانو</a></li>
+          <li><a href="index.html#matches">المباريات</a></li>
+          <li><a href="tactics.html" class="active">لوحة التكتيك</a></li>
+        </ul>
+        <button id="langToggle" class="nexo-lang-btn" type="button">EN</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="tac-hero">
+        <div class="nexo-container">
+          <div class="tac-hero-card">
+            <div>
+              <span class="nexo-pill">NEXO TACTICS LAB • 20 DEC 2026</span>
+              <h1>لوحة التكتيك التفاعلية وتصويت الجمهور</h1>
+              <p>تحكم خطوة بخطوة في مرتدة يوفنتوس الحاسمة، صوّت على التشكيلة الأساسية وتابع التغيير فوراً على الملعب، وشارك توقعاتك للنتائج والهدافين.</p>
+            </div>
+            <a href="index.html" class="tac-btn tac-btn-primary" style="text-decoration:none;">رجوع للرئيسية</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Interactive Juventus Counter-Attack + Momentum Timeline -->
+      <section class="nexo-section">
+        <div class="nexo-container tac-grid-2">
+          <div class="tac-panel">
+            <div class="tac-panel-head">
+              <h2>مختبر المرتدات التفاعلي: يوفنتوس 3 - 0 روما (79')</h2>
+              <button id="replayPathBtn" class="tac-btn tac-btn-primary" type="button">تشغيل تلقائي</button>
+            </div>
+
+            <div class="tac-step-bar">
+              <button type="button" class="tac-step-btn active" data-step="0">
+                1. افتكاك بريمر
+                <span>حافة منطقة الجزاء</span>
+              </button>
+              <button type="button" class="tac-step-btn" data-step="1">
+                2. تمهيد فولتماده
+                <span>كسر خط الوسط</span>
+              </button>
+              <button type="button" class="tac-step-btn" data-step="2">
+                3. هدف كونسيساو
+                <span>الدقيقة 79' (3-0)</span>
+              </button>
+            </div>
+
+            <div class="tac-svg-wrap">
+              <svg viewBox="0 0 800 420" aria-label="Interactive Juventus counter-attack diagram">
+                <rect width="800" height="420" fill="#0d1316" />
+                <rect x="24" y="20" width="752" height="380" fill="none" stroke="rgba(250,250,250,0.18)" stroke-width="2" />
+                <line x1="400" y1="20" x2="400" y2="400" stroke="rgba(250,250,250,0.18)" stroke-width="2" />
+                <circle cx="400" cy="210" r="58" fill="none" stroke="rgba(250,250,250,0.18)" stroke-width="2" />
+                <rect x="24" y="110" width="110" height="200" fill="none" stroke="rgba(250,250,250,0.18)" stroke-width="2" />
+                <rect x="666" y="110" width="110" height="200" fill="none" stroke="rgba(250,250,250,0.18)" stroke-width="2" />
+
+                <!-- Interactive Segments -->
+                <path id="seg1" class="tac-pass-seg" d="M 122 252 Q 300 175, 488 190" />
+                <path id="seg2" class="tac-pass-seg" d="M 488 190 Q 595 140, 705 198" />
+
+                <!-- Nodes -->
+                <circle cx="122" cy="252" r="20" fill="#18181b" stroke="#F59E0B" stroke-width="3" />
+                <text x="122" y="257" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="900">3</text>
+                <text x="122" y="292" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="800">Bremer</text>
+
+                <circle cx="488" cy="190" r="20" fill="#18181b" stroke="#F59E0B" stroke-width="3" />
+                <text x="488" y="195" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="900">W</text>
+                <text x="488" y="158" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="800">Woltemade</text>
+
+                <circle cx="705" cy="198" r="20" fill="#18181b" stroke="#F59E0B" stroke-width="3" />
+                <circle cx="705" cy="198" r="24" class="tac-pulse-ring" />
+                <text x="705" y="203" text-anchor="middle" fill="#FAFAFA" font-size="13" font-weight="900">C</text>
+                <text x="692" y="239" text-anchor="middle" fill="#F59E0B" font-size="13" font-weight="900">Conceição 79'</text>
+
+                <!-- Moving Ball -->
+                <g id="ballMarker" class="tac-ball-marker" transform="translate(122, 252)">
+                  <circle cx="0" cy="0" r="9" fill="#F59E0B" stroke="#0E0E10" stroke-width="2" />
+                </g>
+              </svg>
+            </div>
+            <div id="juveCaption" class="tac-step-caption"></div>
+          </div>
+
+          <div class="tac-panel">
+            <div class="tac-panel-head">
+              <h2>نبض لحظات أمس الحاسمة</h2>
+              <span class="nexo-pill">اضغط على النقطة</span>
+            </div>
+            <div id="momentumList" class="tac-momentum-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Signature Interactive Split Pitch + Live Lineup Battle Voting -->
+      <section class="nexo-section">
+        <div class="nexo-container">
+          <div class="tac-panel">
+            <div class="tac-panel-head">
+              <div>
+                <h2>ملعب التشكيلة التفاعلي — قمة أرسنال × مانشستر يونايتد</h2>
+                <span id="pitchLabel" style="font-size:0.86rem;color:var(--nexo-accent);font-weight:700;"></span>
+              </div>
+              <div class="tac-controls">
+                <button class="tac-btn active" type="button" data-team="arsenal">أرسنال</button>
+                <button class="tac-btn" type="button" data-team="utd">مانشستر يونايتد</button>
+                <button class="tac-btn active" type="button" data-phase="base">تنظيم 4-2-3-1</button>
+                <button class="tac-btn" type="button" data-phase="attack">تحوّل هجومي 3-2-5</button>
+              </div>
+            </div>
+
+            <!-- PROMINENT INJURIES & PROBABLE XI NOTICE AT THE TOP -->
+            <div class="tac-intel-strip">
+              <div class="tac-intel-card is-arsenal">
+                <div class="tac-intel-title">
+                  <span>تشكيلة أرسنال المتوقعة قبل الإعلان الرسمي</span>
+                  <span class="tac-intel-badge">غيابات مؤثرة</span>
+                </div>
+                <div class="tac-intel-text"><strong>ساكا</strong> مصاب (خارج القائمة) • <strong>زوبيمندي</strong> محل شك — مادويكي ورايس وغيماريش يعوّضون الأدوار.</div>
+              </div>
+              <div class="tac-intel-card">
+                <div class="tac-intel-title">
+                  <span>تشكيلة مانشستر يونايتد المتوقعة</span>
+                  <span class="tac-intel-badge">أزمة إصابات</span>
+                </div>
+                <div class="tac-intel-text"><strong>يورو، أوغارتي، باليبا، شيشكو</strong> خارج القائمة • شكوك حول دي ليخت وليساندرو وكونيا.</div>
+              </div>
+            </div>
+
+            <div class="tac-pitch-frame">
+              <div id="splitPitch" class="tac-pitch" aria-label="Interactive tactical pitch"></div>
+              <div id="roleBar" class="tac-role-bar"></div>
+            </div>
+
+            <!-- LIVE LINEUP VOTING BATTLES -->
+            <div class="tac-lineup-polls">
+              <div class="tac-lineup-polls-head">
+                <h3>صوّت على التشكيلة الأساسية — مين لازم يبدأ؟</h3>
+                <span class="nexo-pill">اختيارك يحدّث الملعب مباشرة</span>
+              </div>
+              <div id="lineupPolls" class="tac-lineup-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE FAN PREDICTIONS & GOALSCORERS VOTING HUB -->
+      <section class="nexo-section">
+        <div class="nexo-container">
+          <div class="nexo-section-head tac-poll-toolbar">
+            <div>
+              <h2 class="nexo-section-title">توقعات قمم اليوم وتصويت الجمهور (20 ديسمبر 2026)</h2>
+              <p class="nexo-section-sub">توقّع الفائز، سجّل النتيجة الدقيقة، واختر مسجلي الأهداف المحتملين</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;">
+              <span class="tac-demo-note">حفظ محلي على متصفحك • جاهز للربط بـ Firebase</span>
+              <button id="resetVotesBtn" class="tac-btn" type="button">تصفير أصواتي</button>
+            </div>
+          </div>
+          <div id="predGrid" class="tac-pred-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/tactics.js"></script>
+  </body>
+</html>

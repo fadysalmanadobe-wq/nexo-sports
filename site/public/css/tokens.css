@@ -1,0 +1,61 @@
+/* NEXO (نيكسو) — Locked Design System Tokens */
+:root {
+  /* Core Palette */
+  --nexo-bg: #0E0E10;
+  --nexo-surface: #16161A;
+  --nexo-surface-elevated: #1E1E24;
+  --nexo-border: rgba(250, 250, 250, 0.08);
+  --nexo-accent: #F59E0B;
+  --nexo-accent-hover: #D97706;
+  --nexo-accent-soft: rgba(245, 158, 11, 0.14);
+
+  /* Typography Colors */
+  --nexo-text-primary: #FAFAFA;
+  --nexo-text-secondary: #D4D4D8;
+  --nexo-text-muted: #A1A1AA;
+
+  /* Bilingual Font Stacks */
+  --nexo-font-ar: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --nexo-font-en: "Inter", "Montserrat", system-ui, sans-serif;
+
+  /* Spacing & Layout */
+  --nexo-radius-sm: 8px;
+  --nexo-radius-md: 12px;
+  --nexo-radius-lg: 16px;
+  --nexo-container: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--nexo-bg);
+  color: var(--nexo-text-primary);
+  scroll-behavior: smooth;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--nexo-font-ar);
+  text-align: start;
+}
+
+html[dir="ltr"] body {
+  font-family: var(--nexo-font-en);
+  text-align: start;
+}
+
+body {
+  margin: 0;
+  background-color: var(--nexo-bg);
+  color: var(--nexo-text-primary);
+  line-height: 1.6;
+}
+
+/* Logical utility examples to avoid hardcoded left/right */
+.nexo-container {
+  width: min(100% - 2rem, var(--nexo-container));
+  margin-inline: auto;
+}

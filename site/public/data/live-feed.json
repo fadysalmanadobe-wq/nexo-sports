@@ -1,0 +1,9 @@
+{
+  "updatedAt": "2026-12-20T15:00:00Z",
+  "source": "nexo-baseline-static",
+  "note": "Auto-updated by .github/workflows/nexo-live-update.yml once FOOTBALL_DATA_API_KEY secret is configured on GitHub.",
+  "matches": [],
+  "ticker": [],
+  "news": [],
+  "romano": []
+}

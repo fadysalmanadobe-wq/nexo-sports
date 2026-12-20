@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXO — حزمة بطاقات 4:5 الجاهزة للسوشيال ميديا</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #070709;
+        color: #fafafa;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      h1 { margin: 0 0 8px; font-size: 26px; }
+      p.lead { margin: 0 0 28px; color: #d4d4d8; font-size: 14px; }
+      .deck {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+        gap: 28px;
+      }
+      /* 4:5 aspect ratio scaled cleanly for screen preview / screenshot export */
+      .card {
+        aspect-ratio: 4 / 5;
+        background: #0e0e10;
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        border-radius: 18px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 28px;
+      }
+      .card.bg-stadium {
+        background:
+          linear-gradient(180deg, rgba(14,14,16,0.22) 0%, rgba(14,14,16,0.68) 56%, #0e0e10 100%),
+          url("../../site/public/assets/images/hero-stadium.jpg") center / cover no-repeat;
+      }
+      .card.bg-crowd {
+        background:
+          linear-gradient(180deg, rgba(14,14,16,0.25) 0%, rgba(14,14,16,0.72) 56%, #0e0e10 100%),
+          url("../../site/public/assets/images/crowd-night.jpg") center / cover no-repeat;
+      }
+      .card.bg-slate {
+        background:
+          linear-gradient(180deg, rgba(14,14,16,0.22) 0%, rgba(14,14,16,0.72) 56%, #0e0e10 100%),
+          url("../../site/public/assets/images/romano-desk.jpg") center / cover no-repeat;
+      }
+      .card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .pill {
+        background: #f59e0b;
+        color: #0e0e10;
+        font-weight: 900;
+        font-size: 12px;
+        padding: 5px 12px;
+        border-radius: 999px;
+      }
+      .logo {
+        width: 42px;
+        height: 42px;
+        object-fit: contain;
+        opacity: 0.9;
+      }
+      .big-stat {
+        font-family: "Inter", sans-serif;
+        font-size: 62px;
+        font-weight: 900;
+        color: #f59e0b;
+        line-height: 1;
+        margin-bottom: 10px;
+        direction: ltr;
+        text-align: right;
+      }
+      .headline {
+        margin: 0 0 8px;
+        font-size: 27px;
+        font-weight: 900;
+        line-height: 1.25;
+      }
+      .sub {
+        margin: 0;
+        font-size: 15px;
+        color: #d4d4d8;
+        line-height: 1.5;
+      }
+      .footer {
+        margin-top: 14px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(250,250,250,0.12);
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        color: #a1a1aa;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>حزمة بطاقات NEXO (نسبة 4:5 للسوشيال ميديا)</h1>
+    <p class="lead">مبنية بهوية نيكسو المعتمدة (#0E0E10 و#F59E0B) والنتائج الرسمية الموثقة لـ 19–20 ديسمبر 2026 بدون أي صور مخالفة للحقوق.</p>
+
+    <div class="deck">
+      <article class="card bg-slate">
+        <div class="card-top">
+          <span class="pill">الدوري الإيطالي • تحليل</span>
+          <img class="logo" src="../../site/public/assets/logo/nexo-mark-official.png" alt="NEXO" />
+        </div>
+        <div>
+          <div class="big-stat">0 - 3</div>
+          <h2 class="headline">يوفنتوس يضرب روما بثلاثية في الأوليمبيكو</h2>
+          <p class="sub">كولو مواني (18')، فولتماده ركلة جزاء (42')، ومرتدة كونسيساو الحاسمة (79').</p>
+          <div class="footer"><span>19 ديسمبر 2026</span><span>NEXO SPORTS</span></div>
+        </div>
+      </article>
+
+      <article class="card bg-stadium">
+        <div class="card-top">
+          <span class="pill">البريميرليغ • الجولة 16</span>
+          <img class="logo" src="../../site/public/assets/logo/nexo-mark-official.png" alt="NEXO" />
+        </div>
+        <div>
+          <div class="big-stat">2 - 1</div>
+          <h2 class="headline">ثنائية غاكبو وتصديات أليسون تحسم قمة أنفيلد</h2>
+          <p class="sub">ليفربول يتجاوز توتنهام بصعوبة بينما نجا السيتي من هال سيتي بنفس النتيجة.</p>
+          <div class="footer"><span>19 ديسمبر 2026</span><span>NEXO SPORTS</span></div>
+        </div>
+      </article>
+
+      <article class="card bg-crowd">
+        <div class="card-top">
+          <span class="pill">كأس السوبر السعودي</span>
+          <img class="logo" src="../../site/public/assets/logo/nexo-mark-official.png" alt="NEXO" />
+        </div>
+        <div>
+          <div class="big-stat">20 سنة</div>
+          <h2 class="headline">الأهلي إلى النهائي ورقم تاريخي لكينتيه</h2>
+          <p class="sub">أصغر هداف وأول غامبي يسجل بتاريخ البطولة خلال الفوز 2-0 على القادسية في الكويت.</p>
+          <div class="footer"><span>19 ديسمبر 2026</span><span>NEXO SPORTS</span></div>
+        </div>
+      </article>
+
+      <article class="card bg-slate">
+        <div class="card-top">
+          <span class="pill">البوندسليغا • صدارة</span>
+          <img class="logo" src="../../site/public/assets/logo/nexo-mark-official.png" alt="NEXO" />
+        </div>
+        <div>
+          <div class="big-stat">4 - 1</div>
+          <h2 class="headline">ليفركوزن يقفز للصدارة برباعية ضد فرانكفورت</h2>
+          <p class="sub">باتريك شيك على قائمة الهدافين ولايبزيغ يهزم دورتموند 2-0 في نفس الجولة.</p>
+          <div class="footer"><span>19 ديسمبر 2026</span><span>NEXO SPORTS</span></div>
+        </div>
+      </article>
+
+      <article class="card bg-stadium">
+        <div class="card-top">
+          <span class="pill">قمة اليوم • توقعات</span>
+          <img class="logo" src="../../site/public/assets/logo/nexo-mark-official.png" alt="NEXO" />
+        </div>
+        <div>
+          <div class="big-stat">3 - 1 ؟</div>
+          <h2 class="headline">أرسنال × مانشستر يونايتد في ملعب الإمارات</h2>
+          <p class="sub">صدام المتصدر بالمركز 19 وسط غياب ساكا عن أرسنال وأزمة إصابات في دفاع يونايتد.</p>
+          <div class="footer"><span>20 ديسمبر 2026 • 16:30 UTC</span><span>NEXO SPORTS</span></div>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>

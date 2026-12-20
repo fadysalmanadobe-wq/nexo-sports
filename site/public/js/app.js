@@ -348,6 +348,9 @@
         const { timeStr, shiftLabel } = formatKickoff(m.kickoffUtc, state.tz);
         const isFT = m.status === "FT";
         const isLive = m.status === "LIVE";
+        const elapsedMin = (Date.now() - new Date(m.kickoffUtc).getTime()) / 60000;
+        const isUnverifiedLive = !isFT && !isLive && elapsedMin >= 0 && elapsedMin <= 120;
+        const isUnverifiedDone = !isFT && !isLive && elapsedMin > 120;
         const isHot = m.importance >= 94;
         let centerHtml;
         let centerDir = "";
@@ -360,8 +363,22 @@
           centerDir = ' dir="ltr"';
           centerHtml = `${timeStr}${shiftLabel ? `<span class="nexo-day-shift">${shiftLabel}</span>` : ""}`;
         }
-        const badgeText = isLive ? (state.lang === "ar" ? "مباشر الآن" : "LIVE") : (isFT ? `${t.statusFT} • ${timeStr}` : t.statusUPCOMING);
-        const badgeClass = isLive ? "nexo-status-live" : (isFT ? "nexo-status-ft" : "nexo-status-upcoming");
+        const badgeText = isLive
+          ? (state.lang === "ar" ? "مباشر الآن" : "LIVE")
+          : isFT
+            ? `${t.statusFT} • ${timeStr}`
+            : isUnverifiedDone
+              ? (state.lang === "ar" ? "انتهت • بانتظار النتيجة" : "FT • Pending")
+              : isUnverifiedLive
+                ? (state.lang === "ar" ? "جارية • بدون بث لحظي" : "In Play • No feed")
+                : t.statusUPCOMING;
+        const badgeClass = isLive
+          ? "nexo-status-live"
+          : (isFT || isUnverifiedDone)
+            ? "nexo-status-ft"
+            : isUnverifiedLive
+              ? "nexo-status-live"
+              : "nexo-status-upcoming";
 
         return `
           <article class="nexo-match-row${isHot ? " is-hot" : ""}${isLive ? " is-live" : ""}">
@@ -432,34 +449,30 @@
 
 
   window.nexoRefreshAll = refreshAll;
-  function normalizeTeamKey(name) {
-    return String(name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  function canonicalMatchKey(m) {
+    // Use canonical Arabic team names (shared by both matches-data.js and update_live_feed.py)
+    // so shortName differences like "Celta" vs "Celta Vigo" or "Atleti" vs "Atlético Madrid" NEVER duplicate.
+    const h = String(m.homeAr || m.homeEn || "").replace(/\s+/g, "").toLowerCase();
+    const a = String(m.awayAr || m.awayEn || "").replace(/\s+/g, "").toLowerCase();
+    return (m.day || "") + "|" + h + "|" + a;
   }
 
   function mergeMatchLists(baseList, liveList) {
     const merged = [];
     const seen = {};
 
-    // 1. Always keep Arab/African matches from curated baseList
-    baseList.forEach((m) => {
-      if (m.leagueId === "caf" || m.leagueId === "saudisuper") {
-        merged.push(m);
-        seen[m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn)] = true;
-      }
-    });
-
-    // 2. Add all live European matches (Arabic names + official crests + LIVE/FT scores)
+    // 1. Live matches always take highest priority (real scores, crests, LIVE/FT status)
     liveList.forEach((m) => {
-      const key = m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn);
+      const key = canonicalMatchKey(m);
       if (!seen[key]) {
         merged.push(m);
         seen[key] = true;
       }
     });
 
-    // 3. Keep any remaining curated matches not present in live feed
+    // 2. Add curated matches ONLY if not already present (preserves CAF / Saudi Super Cup & unmapped games)
     baseList.forEach((m) => {
-      const key = m.day + "|" + normalizeTeamKey(m.homeEn) + "|" + normalizeTeamKey(m.awayEn);
+      const key = canonicalMatchKey(m);
       if (!seen[key]) {
         merged.push(m);
         seen[key] = true;

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:52:32Z",
+  "updatedAt": "2026-12-20T21:30:02Z",
   "source": "football-data.org+api-football",
   "note": "Synced 34 EU matches + 5 Arab/CAF matches.",
   "matches": [
@@ -18,8 +18,8 @@
       "awayEn": "Newcastle",
       "awayLogo": "https://crests.football-data.org/67.png",
       "kickoffUtc": "2026-12-19T12:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 4",
       "importance": 80
     },
     {
@@ -37,8 +37,8 @@
       "awayEn": "Santander",
       "awayLogo": "https://crests.football-data.org/5335.png",
       "kickoffUtc": "2026-12-19T13:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "4 - 0",
       "importance": 78
     },
     {
@@ -56,8 +56,8 @@
       "awayEn": "Parma",
       "awayLogo": "https://crests.football-data.org/112.png",
       "kickoffUtc": "2026-12-19T14:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "4 - 1",
       "importance": 74
     },
     {
@@ -75,8 +75,8 @@
       "awayEn": "Frankfurt",
       "awayLogo": "https://crests.football-data.org/19.png",
       "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "4 - 1",
       "importance": 90
     },
     {
@@ -94,8 +94,8 @@
       "awayEn": "1. FC Köln",
       "awayLogo": "https://crests.football-data.org/1.png",
       "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "2 - 2",
       "importance": 72
     },
     {
@@ -113,8 +113,8 @@
       "awayEn": "HSV",
       "awayLogo": "https://crests.football-data.org/7.png",
       "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 1",
       "importance": 72
     },
     {
@@ -132,8 +132,8 @@
       "awayEn": "SC Paderborn",
       "awayLogo": "https://crests.football-data.org/29.png",
       "kickoffUtc": "2026-12-19T14:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "3 - 2",
       "importance": 72
     },
     {
@@ -151,8 +151,8 @@
       "awayEn": "Hull City",
       "awayLogo": "https://crests.football-data.org/322.png",
       "kickoffUtc": "2026-12-19T15:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "2 - 1",
       "importance": 90
     },
     {
@@ -170,8 +170,8 @@
       "awayEn": "Fulham",
       "awayLogo": "https://crests.football-data.org/63.png",
       "kickoffUtc": "2026-12-19T15:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "3 - 0",
       "importance": 76
     },
     {
@@ -189,8 +189,8 @@
       "awayEn": "Coventry City",
       "awayLogo": "https://crests.football-data.org/1076.png",
       "kickoffUtc": "2026-12-19T15:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 1",
       "importance": 76
     },
     {
@@ -208,8 +208,8 @@
       "awayEn": "Espanyol",
       "awayLogo": "https://crests.football-data.org/80.png",
       "kickoffUtc": "2026-12-19T15:15:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "0 - 2",
       "importance": 78
     },
     {
@@ -227,28 +227,9 @@
       "awayEn": "Como 1907",
       "awayLogo": "https://crests.football-data.org/7397.png",
       "kickoffUtc": "2026-12-19T17:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 1",
       "importance": 88
-    },
-    {
-      "id": "fd-565898",
-      "day": "yesterday",
-      "leagueId": "bundesliga",
-      "leagueAr": "الدوري الألماني",
-      "leagueEn": "Bundesliga",
-      "roundAr": "الجولة 14",
-      "roundEn": "MD14",
-      "homeAr": "لايبزيغ",
-      "homeEn": "RB Leipzig",
-      "homeLogo": "https://crests.football-data.org/721.png",
-      "awayAr": "بوروسيا دورتموند",
-      "awayEn": "Dortmund",
-      "awayLogo": "https://crests.football-data.org/4.png",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 95
     },
     {
       "id": "fd-560700",
@@ -265,8 +246,8 @@
       "awayEn": "Tottenham",
       "awayLogo": "https://crests.football-data.org/73.png",
       "kickoffUtc": "2026-12-19T17:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "2 - 1",
       "importance": 98
     },
     {
@@ -284,9 +265,28 @@
       "awayEn": "Villarreal",
       "awayLogo": "https://crests.football-data.org/94.png",
       "kickoffUtc": "2026-12-19T17:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 3",
       "importance": 78
+    },
+    {
+      "id": "fd-565898",
+      "day": "yesterday",
+      "leagueId": "bundesliga",
+      "leagueAr": "الدوري الألماني",
+      "leagueEn": "Bundesliga",
+      "roundAr": "الجولة 14",
+      "roundEn": "MD14",
+      "homeAr": "لايبزيغ",
+      "homeEn": "RB Leipzig",
+      "homeLogo": "https://crests.football-data.org/721.png",
+      "awayAr": "بوروسيا دورتموند",
+      "awayEn": "Dortmund",
+      "awayLogo": "https://crests.football-data.org/4.png",
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "status": "FT",
+      "score": "2 - 0",
+      "importance": 95
     },
     {
       "id": "fd-558481",
@@ -303,8 +303,8 @@
       "awayEn": "Juventus",
       "awayLogo": "https://crests.football-data.org/109.png",
       "kickoffUtc": "2026-12-19T19:45:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "0 - 3",
       "importance": 96
     },
     {
@@ -322,8 +322,8 @@
       "awayEn": "Real Sociedad",
       "awayLogo": "https://crests.football-data.org/92.png",
       "kickoffUtc": "2026-12-19T20:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "3 - 0",
       "importance": 92
     },
     {
@@ -360,6 +360,44 @@
       "awayEn": "Málaga",
       "awayLogo": "https://crests.football-data.org/84.png",
       "kickoffUtc": "2026-12-20T13:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 74
+    },
+    {
+      "id": "fd-560694",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "نوتنغهام فورست",
+      "homeEn": "Nottingham",
+      "homeLogo": "https://crests.football-data.org/351.png",
+      "awayAr": "إيفرتون",
+      "awayEn": "Everton",
+      "awayLogo": "https://crests.football-data.org/62.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 76
+    },
+    {
+      "id": "fd-558487",
+      "day": "today",
+      "leagueId": "seriea",
+      "leagueAr": "الدوري الإيطالي",
+      "leagueEn": "Serie A",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "تورينو",
+      "homeEn": "Torino",
+      "homeLogo": "https://crests.football-data.org/586.png",
+      "awayAr": "كالياري",
+      "awayEn": "Cagliari",
+      "awayLogo": "https://crests.football-data.org/104.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
       "status": "UPCOMING",
       "score": null,
       "importance": 74
@@ -422,44 +460,6 @@
       "importance": 80
     },
     {
-      "id": "fd-560694",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "نوتنغهام فورست",
-      "homeEn": "Nottingham",
-      "homeLogo": "https://crests.football-data.org/351.png",
-      "awayAr": "إيفرتون",
-      "awayEn": "Everton",
-      "awayLogo": "https://crests.football-data.org/62.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 76
-    },
-    {
-      "id": "fd-558487",
-      "day": "today",
-      "leagueId": "seriea",
-      "leagueAr": "الدوري الإيطالي",
-      "leagueEn": "Serie A",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "تورينو",
-      "homeEn": "Torino",
-      "homeLogo": "https://crests.football-data.org/586.png",
-      "awayAr": "كالياري",
-      "awayEn": "Cagliari",
-      "awayLogo": "https://crests.football-data.org/104.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 74
-    },
-    {
       "id": "fd-565897",
       "day": "today",
       "leagueId": "bundesliga",
@@ -498,25 +498,6 @@
       "importance": 92
     },
     {
-      "id": "fd-560699",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "أرسنال",
-      "homeEn": "Arsenal",
-      "homeLogo": "https://crests.football-data.org/57.png",
-      "awayAr": "مانشستر يونايتد",
-      "awayEn": "Man United",
-      "awayLogo": "https://crests.football-data.org/66.png",
-      "kickoffUtc": "2026-12-20T16:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 98
-    },
-    {
       "id": "fd-565900",
       "day": "today",
       "leagueId": "bundesliga",
@@ -534,6 +515,25 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 72
+    },
+    {
+      "id": "fd-560699",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "أرسنال",
+      "homeEn": "Arsenal",
+      "homeLogo": "https://crests.football-data.org/57.png",
+      "awayAr": "مانشستر يونايتد",
+      "awayEn": "Man United",
+      "awayLogo": "https://crests.football-data.org/66.png",
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 98
     },
     {
       "id": "fd-558485",
@@ -555,25 +555,6 @@
       "importance": 74
     },
     {
-      "id": "fd-564789",
-      "day": "today",
-      "leagueId": "laliga",
-      "leagueAr": "الدوري الإسباني",
-      "leagueEn": "La Liga",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "خيتافي",
-      "homeEn": "Getafe",
-      "homeLogo": "https://crests.football-data.org/82.png",
-      "awayAr": "ليفانتي",
-      "awayEn": "Levante",
-      "awayLogo": "https://crests.football-data.org/88.png",
-      "kickoffUtc": "2026-12-20T17:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 74
-    },
-    {
       "id": "fd-564790",
       "day": "today",
       "leagueId": "laliga",
@@ -587,6 +568,25 @@
       "awayAr": "إلتشي",
       "awayEn": "Elche",
       "awayLogo": "https://crests.football-data.org/285.png",
+      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 74
+    },
+    {
+      "id": "fd-564789",
+      "day": "today",
+      "leagueId": "laliga",
+      "leagueAr": "الدوري الإسباني",
+      "leagueEn": "La Liga",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "خيتافي",
+      "homeEn": "Getafe",
+      "homeLogo": "https://crests.football-data.org/82.png",
+      "awayAr": "ليفانتي",
+      "awayEn": "Levante",
+      "awayLogo": "https://crests.football-data.org/88.png",
       "kickoffUtc": "2026-12-20T17:30:00Z",
       "status": "UPCOMING",
       "score": null,
@@ -740,7 +740,7 @@
       "awayEn": "CS Sfaxien",
       "awayLogo": "https://media.api-sports.io/football/teams/983.png",
       "kickoffUtc": "2026-12-20T19:00:00+00:00",
-      "status": "LIVE",
+      "status": "FT",
       "score": "2 - 2",
       "importance": 96
     }
@@ -748,5 +748,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-20T20:52:32Z"
+  "_lastApiFootballAt": "2026-12-20T21:30:02Z"
 }

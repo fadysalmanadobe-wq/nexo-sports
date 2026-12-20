@@ -18,7 +18,7 @@ const NEXO_TICKER = [
   { ar: "يوفنتوس يهزم روما 3-0 في الأوليمبيكو ويختتم عام 2026 بقوة", en: "Juventus beat AS Roma 3-0 at the Olimpico to close out 2026" },
   { ar: "الأهلي السعودي إلى نهائي السوبر بالكويت بعد الفوز 2-0 على القادسية", en: "Al Ahli reach Saudi Super Cup final in Kuwait with 2-0 win over Al Qadsiah" },
   { ar: "مكتب رومانو: يونايتد يستفسر عن ماتيتا وكريستال بالاس يرفض البيع في يناير", en: "Romano Desk: Man United explore Mateta move; Crystal Palace hold firm" },
-  { ar: "الأهلي المصري يواجه الرجاء المغربي اليوم في استاد القاهرة", en: "Al Ahly (EGY) host Raja Casablanca today at Cairo Stadium" },
+  { ar: "الأهلي المصري يواجه الرجاء البيضاوي اليوم في استاد القاهرة", en: "Al Ahly (EGY) host Raja Casablanca today at Cairo Stadium" },
   { ar: "ليفركوزن يتصدر البوندسليغا بعد رباعية في مرمى فرانكفورت", en: "Bayer Leverkusen move top of the Bundesliga after 4-1 win over Frankfurt" }
 ];
 
@@ -33,9 +33,9 @@ const NEXO_NEWS = [
     timeEn: "20 Dec 2026",
     titleAr: "أرسنال يصطدم بمانشستر يونايتد.. وريال مدريد في اختبار رياثور وأتالانتا يواجه نابولي",
     titleEn: "Arsenal Host Man United, Real Madrid Visit Deportivo & Atalanta Face Napoli",
-    excerptAr: "أحد حافل بالقمم الأوروبية والعربية: أنظار العالم تتجه لملعب الإمارات في لندن، فيما يخرج ريال مدريد لمواجهة ديبورتيفو لاكورونيا، ويستضيف الأهلي المصري الرجاء المغربي في القاهرة.",
+    excerptAr: "أحد حافل بالقمم الأوروبية والعربية: أنظار العالم تتجه لملعب الإمارات في لندن، فيما يخرج ريال مدريد لمواجهة ديبورتيفو لاكورونيا، ويستضيف الأهلي المصري الرجاء البيضاوي في القاهرة.",
     excerptEn: "A stacked Sunday across Europe and Africa: Arsenal welcome Manchester United in London, Real Madrid travel to Deportivo La Coruña, and Al Ahly host Raja Casablanca in Cairo.",
-    bodyAr: "تشهد ملاعب اليوم الأحد 20 ديسمبر 2026 مواجهات من العيار الثقيل في مختلف الدوريات. في الدوري الإنجليزي الممتاز (الجولة 16)، يستضيف أرسنال غريمه مانشستر يونايتد على ملعب الإمارات عند 16:30 بتوقيت غرينتش. وفي إسبانيا، يختتم ريال مدريد الجولة 17 خارج أرضه أمام ديبورتيفو لاكورونيا (20:00 UTC)، بينما يصطدم أتالانتا بنابولي في إيطاليا، وتُقام قمة عربية أفريقية منتظرة بين الأهلي المصري والرجاء المغربي في استاد القاهرة.",
+    bodyAr: "تشهد ملاعب اليوم الأحد 20 ديسمبر 2026 مواجهات من العيار الثقيل في مختلف الدوريات. في الدوري الإنجليزي الممتاز (الجولة 16)، يستضيف أرسنال غريمه مانشستر يونايتد على ملعب الإمارات عند 16:30 بتوقيت غرينتش. وفي إسبانيا، يختتم ريال مدريد الجولة 17 خارج أرضه أمام ديبورتيفو لاكورونيا (20:00 UTC)، بينما يصطدم أتالانتا بنابولي في إيطاليا، وتُقام قمة عربية أفريقية منتظرة بين الأهلي المصري والرجاء البيضاوي في استاد القاهرة.",
     bodyEn: "Sunday, December 20, 2026 brings marquee fixtures across continents. Arsenal host Manchester United at the Emirates Stadium (16:30 UTC) in Premier League MW16. In Spain, Real Madrid visit Deportivo La Coruña (20:00 UTC), Atalanta take on Napoli in Serie A, and Al Ahly meet Raja Casablanca at Cairo International Stadium."
   },
   {
@@ -117,7 +117,7 @@ const NEXO_NEWS = [
     titleEn: "Zamalek Beat Young Africans 3-1 Ahead of Al Ahly vs Raja Clash",
     excerptAr: "مولودية الجزائر ونهضة بركان حققا فوزين مهمين خارج وداخل الأرض 1-0 في دوري الأبطال.",
     excerptEn: "MC Alger and RS Berkane both posted 1-0 wins in CAF Champions League group action.",
-    bodyAr: "فاز الزمالك على يانغ أفريكانز بنتيجة 3-1 في دور المجموعات لدوري أبطال أفريقيا، فيما تفوق مولودية الجزائر على الإفريقي التونسي 1-0، وفاز نهضة بركان على سيمبا 1-0. واليوم تتجه الأنظار إلى استاد القاهرة حيث يواجه الأهلي المصري الرجاء المغربي في كأس الكونفيدرالية الأفريقية.",
+    bodyAr: "فاز الزمالك على يانغ أفريكانز بنتيجة 3-1 في دور المجموعات لدوري أبطال أفريقيا، فيما تفوق مولودية الجزائر على الإفريقي التونسي 1-0، وفاز نهضة بركان على سيمبا 1-0. واليوم تتجه الأنظار إلى استاد القاهرة حيث يواجه الأهلي المصري الرجاء البيضاوي في كأس الكونفيدرالية الأفريقية.",
     bodyEn: "Zamalek defeated Young Africans 3-1 in CAF Champions League group play, while MC Alger won 1-0 at Club Africain and RS Berkane edged Simba 1-0. Today, Al Ahly host Raja Casablanca in the CAF Confederation Cup."
   }
 ];
@@ -176,7 +176,7 @@ const NEXO_MATCHES_PREVIEW = [
 
   // TODAY — SUNDAY 20 DEC 2026 (VERIFIED FIXTURES)
   { id: "t-ars-mun", day: "today", leagueId: "epl", leagueAr: "الدوري الإنجليزي", leagueEn: "Premier League", roundAr: "الجولة 16 • الإمارات", roundEn: "MW16 • Emirates", homeAr: "أرسنال", homeEn: "Arsenal", awayAr: "مانشستر يونايتد", awayEn: "Man United", kickoffUtc: "2026-12-20T16:30:00Z", status: "UPCOMING", score: null, importance: 100 },
-  { id: "t-ahl-rca", day: "today", leagueId: "caf", leagueAr: "الكونفيدرالية الأفريقية", leagueEn: "CAF Confed", roundAr: "الجولة 3 • القاهرة", roundEn: "MD3 • Cairo", homeAr: "الأهلي المصري", homeEn: "Al Ahly (EGY)", awayAr: "الرجاء المغربي", awayEn: "Raja Casablanca", kickoffUtc: "2026-12-20T16:00:00Z", status: "UPCOMING", score: null, importance: 96 },
+  { id: "t-ahl-rca", day: "today", leagueId: "caf", leagueAr: "الكونفيدرالية الأفريقية", leagueEn: "CAF Confed", roundAr: "الجولة 3 • القاهرة", roundEn: "MD3 • Cairo", homeAr: "الأهلي المصري", homeEn: "Al Ahly (EGY)", awayAr: "الرجاء البيضاوي", awayEn: "Raja Casablanca", kickoffUtc: "2026-12-20T16:00:00Z", status: "UPCOMING", score: null, importance: 96 },
   { id: "t-dep-rma", day: "today", leagueId: "laliga", leagueAr: "الدوري الإسباني", leagueEn: "La Liga", roundAr: "الجولة 17 • رياثور", roundEn: "MD17 • Riazor", homeAr: "ديبورتيفو لاكورونيا", homeEn: "Deportivo", awayAr: "ريال مدريد", awayEn: "Real Madrid", kickoffUtc: "2026-12-20T20:00:00Z", status: "UPCOMING", score: null, importance: 95 },
   { id: "t-ata-nap", day: "today", leagueId: "seriea", leagueAr: "الدوري الإيطالي", leagueEn: "Serie A", roundAr: "الجولة 16", roundEn: "MD16", homeAr: "أتالانتا", homeEn: "Atalanta", awayAr: "نابولي", awayEn: "Napoli", kickoffUtc: "2026-12-20T19:45:00Z", status: "UPCOMING", score: null, importance: 94 },
   { id: "t-usm-css", day: "today", leagueId: "caf", leagueAr: "الكونفيدرالية الأفريقية", leagueEn: "CAF Confed", roundAr: "الجولة 3 • الجزائر", roundEn: "MD3 • Algiers", homeAr: "اتحاد العاصمة", homeEn: "USM Alger", awayAr: "الصفاقسي التونسي", awayEn: "CS Sfaxien", kickoffUtc: "2026-12-20T19:00:00Z", status: "UPCOMING", score: null, importance: 89 },

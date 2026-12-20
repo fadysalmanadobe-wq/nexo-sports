@@ -168,10 +168,31 @@
     }
   }
 
+  function buildAutoResultTickerItems() {
+    const all = window.NEXO_LIVE_MATCHES || [];
+    const highlights = all
+      .filter((m) => m.day === "today" && (m.status === "LIVE" || m.status === "FT") && m.score)
+      .sort((a, b) => (a.status === "LIVE" ? -1 : 1) - (b.status === "LIVE" ? -1 : 1) || (b.importance || 0) - (a.importance || 0))
+      .slice(0, 6);
+    return highlights.map((m) => {
+      const parts = String(m.score).split("-").map((s) => s.trim());
+      const hS = parts[0] !== undefined ? parts[0] : "0";
+      const aS = parts[1] !== undefined ? parts[1] : "0";
+      const arLabel = m.status === "LIVE" ? "مباشر" : "انتهت";
+      const enLabel = m.status === "LIVE" ? "LIVE" : "FT";
+      return {
+        ar: `${arLabel}: ${m.homeAr} ${hS} - ${aS} ${m.awayAr} (${m.leagueAr})`,
+        en: `${enLabel}: ${m.homeEn} ${hS} - ${aS} ${m.awayEn} (${m.leagueEn})`
+      };
+    });
+  }
+
   function renderTicker() {
     const el = document.getElementById("tickerTrack");
     if (!el) return;
-    el.innerHTML = NEXO_TICKER.map(
+    const autoItems = buildAutoResultTickerItems();
+    const combined = autoItems.concat(NEXO_TICKER);
+    el.innerHTML = combined.map(
       (item) => `<span class="nexo-ticker-item"><span class="nexo-ticker-dot"></span>${state.lang === "ar" ? item.ar : item.en}</span>`
     ).join("");
   }
@@ -186,6 +207,37 @@
     backdrop.classList.add("open");
   }
 
+  function buildTodayResultsNewsCard() {
+    const all = window.NEXO_LIVE_MATCHES || [];
+    const results = all
+      .filter((m) => m.day === "today" && (m.status === "LIVE" || m.status === "FT") && m.score)
+      .sort((a, b) => (a.status === "LIVE" ? -1 : 1) - (b.status === "LIVE" ? -1 : 1) || (b.importance || 0) - (a.importance || 0))
+      .slice(0, 6);
+    if (!results.length) return null;
+
+    const arLines = results.map((m) => {
+      const tag = m.status === "LIVE" ? "مباشر" : "انتهت";
+      return `${tag}: ${m.homeAr} ${m.score} ${m.awayAr} (${m.leagueAr})`;
+    });
+    const enLines = results.map((m) => {
+      const tag = m.status === "LIVE" ? "LIVE" : "FT";
+      return `${tag}: ${m.homeEn} ${m.score} ${m.awayEn} (${m.leagueEn})`;
+    });
+    return {
+      id: "n-live-today",
+      categoryAr: "تحديث تلقائي • اليوم",
+      categoryEn: "Auto-Updated • Today",
+      timeAr: "نتائج اليوم أولاً بأول",
+      timeEn: "Today's Live & FT Scores",
+      titleAr: "أحدث نتائج مباريات اليوم المباشرة والنهائية",
+      titleEn: "Latest Live & Final Results Today",
+      excerptAr: arLines.slice(0, 3).join(" • "),
+      excerptEn: enLines.slice(0, 3).join(" • "),
+      bodyAr: arLines.join("\n"),
+      bodyEn: enLines.join("\n")
+    };
+  }
+
   function renderNews() {
     const heroGrid = document.getElementById("newsHeroGrid");
     const rowGrid = document.getElementById("newsRowGrid");
@@ -194,7 +246,8 @@
 
     const lead = NEXO_NEWS.find((n) => n.featured);
     const sides = NEXO_NEWS.filter((n) => n.side);
-    const others = NEXO_NEWS.filter((n) => !n.featured && !n.side);
+    const autoCard = buildTodayResultsNewsCard();
+    const others = (autoCard ? [autoCard] : []).concat(NEXO_NEWS.filter((n) => !n.featured && !n.side));
 
     heroGrid.innerHTML = `
       <article class="nexo-lead-card" data-news-id="${lead.id}">
@@ -244,7 +297,8 @@
 
     document.querySelectorAll("[data-news-id]").forEach((card) => {
       card.addEventListener("click", () => {
-        const found = NEXO_NEWS.find((x) => x.id === card.getAttribute("data-news-id"));
+        const id = card.getAttribute("data-news-id");
+        const found = id === "n-live-today" ? autoCard : NEXO_NEWS.find((x) => x.id === id);
         if (found) openNewsModal(found);
       });
     });

@@ -265,30 +265,167 @@ def enrich_existing_matches(matches):
     return matches
 
 
+# Complementary Arab & African leagues via API-Football free tier (100 req/day)
+API_FOOTBALL_LEAGUES = {
+    12: ("caf", "دوري أبطال أفريقيا", "CAF Champions League", 88),
+    20: ("caf", "الكونفيدرالية الأفريقية", "CAF Confederation Cup", 84),
+    514: ("saudisuper", "كأس السوبر السعودي", "Saudi Super Cup", 90),
+    307: ("spl", "دوري روشن السعودي", "Saudi Pro League", 80),
+}
+
+ARAB_AFRICAN_NAMES_AR = {
+    "Al Ahly": "الأهلي المصري",
+    "Al-Ahly": "الأهلي المصري",
+    "Al Ahly SC": "الأهلي المصري",
+    "Raja Casablanca": "الرجاء البيضاوي",
+    "Raja Club Athletic": "الرجاء البيضاوي",
+    "Raja CA": "الرجاء البيضاوي",
+    "Zamalek": "الزمالك",
+    "Zamalek SC": "الزمالك",
+    "USM Alger": "اتحاد العاصمة",
+    "CS Sfaxien": "الصفاقسي التونسي",
+    "Al-Ahli Jeddah": "الأهلي السعودي",
+    "Al Ahli Saudi": "الأهلي السعودي",
+    "Al-Qadisiyah": "القادسية",
+    "Al Qadsiah": "القادسية",
+    "Al-Hilal Saudi FC": "الهلال السعودي",
+    "Al-Nassr": "النصر السعودي",
+    "Al-Ittihad FC": "الاتحاد السعودي",
+    "MC Alger": "مولودية الجزائر",
+    "Club Africain": "الإفريقي التونسي",
+    "RS Berkane": "نهضة بركان",
+    "RSB Berkane": "نهضة بركان",
+    "Simba": "سيمبا",
+    "Young Africans": "يانغ أفريكانز",
+    "Esperance Tunis": "الترجي التونسي",
+    "Wydad AC": "الوداد البيضاوي",
+    "Pyramids FC": "بيراميدز",
+}
+
+
+def translate_arab_african_ar(name: str) -> str:
+    return ARAB_AFRICAN_NAMES_AR.get(name, CLUB_NAMES_AR.get(name, name))
+
+
+def should_poll_api_football(last_iso: str, min_interval_minutes: int = 20) -> bool:
+    if not last_iso:
+        return True
+    try:
+        last_dt = datetime.fromisoformat(last_iso.replace("Z", "+00:00"))
+        return (datetime.now(timezone.utc) - last_dt) >= timedelta(minutes=min_interval_minutes)
+    except ValueError:
+        return True
+
+
+def fetch_api_football_arab_caf(api_key: str):
+    """Fetches today's Arab & African fixtures in 1 single API call (throttled to <=72 calls/day)."""
+    now = datetime.now(timezone.utc)
+    today = now.date()
+    url = f"https://v3.football.api-sports.io/fixtures?date={today.isoformat()}&timezone=UTC"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "x-apisports-key": api_key,
+            "User-Agent": "NEXO-Sports-Updater/1.0",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    matches = []
+    for item in data.get("response", []):
+        league = item.get("league") or {}
+        lid = league.get("id")
+        if lid not in API_FOOTBALL_LEAGUES:
+            continue
+        league_id, league_ar, league_en, base_imp = API_FOOTBALL_LEAGUES[lid]
+        fixture = item.get("fixture") or {}
+        teams = item.get("teams") or {}
+        goals = item.get("goals") or {}
+        status_short = (fixture.get("status") or {}).get("short", "NS")
+        if status_short in ("FT", "AET", "PEN"):
+            status = "FT"
+        elif status_short in ("1H", "HT", "2H", "ET", "BT", "P", "LIVE"):
+            status = "LIVE"
+        else:
+            status = "UPCOMING"
+
+        gh, ga = goals.get("home"), goals.get("away")
+        score = f"{gh} - {ga}" if (gh is not None and ga is not None) else None
+        home = teams.get("home") or {}
+        away = teams.get("away") or {}
+        home_en = home.get("name") or "Home"
+        away_en = away.get("name") or "Away"
+        home_ar = translate_arab_african_ar(home_en)
+        away_ar = translate_arab_african_ar(away_en)
+        utc_iso = fixture.get("date") or now.isoformat().replace("+00:00", "Z")
+        rnd = league.get("round") or ""
+        is_big = any(k in (home_en + " " + away_en) for k in ("Al Ahly", "Raja", "Zamalek", "Al-Hilal", "Al-Nassr", "Al-Ahli", "USM Alger", "Sfaxien"))
+
+        matches.append(
+            {
+                "id": f"af-{fixture.get('id')}",
+                "day": classify_day(utc_iso, today),
+                "leagueId": league_id,
+                "leagueAr": league_ar,
+                "leagueEn": league_en,
+                "roundAr": rnd or league_ar,
+                "roundEn": rnd or league_en,
+                "homeAr": home_ar,
+                "homeEn": home_en,
+                "homeLogo": home.get("logo"),
+                "awayAr": away_ar,
+                "awayEn": away_en,
+                "awayLogo": away.get("logo"),
+                "kickoffUtc": utc_iso,
+                "status": status,
+                "score": score,
+                "importance": min(100, base_imp + (12 if is_big else 0)),
+            }
+        )
+    return matches
+
+
 def main():
     payload = load_existing()
     old_matches_json = json.dumps(payload.get("matches", []), ensure_ascii=False, sort_keys=True)
     api_key = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
+    af_key = os.environ.get("API_FOOTBALL_KEY", "").strip()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    eu_matches = None
     if api_key:
         try:
-            matches = fetch_football_data(api_key)
-            if matches:
-                payload["matches"] = matches
+            fetched = fetch_football_data(api_key)
+            if fetched:
+                eu_matches = fetched
                 payload["source"] = "football-data.org"
-                payload["note"] = f"Fetched {len(matches)} matches via football-data.org free tier (Arabic names + marquee ranking)."
             else:
-                print("API responded with 0 matches in window; leaving live-feed.json unchanged.")
-                return
+                print("football-data.org responded with 0 matches in window.")
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
-            print(f"API fetch skipped ({exc}); leaving live-feed.json unchanged.")
-            return
+            print(f"football-data.org fetch skipped ({exc}).")
     else:
         if payload.get("matches"):
             payload["matches"] = enrich_existing_matches(payload["matches"])
         payload["source"] = payload.get("source") or "nexo-baseline-static"
-        payload["note"] = "Enriched local feed with Arabic club names and marquee ranking."
+
+    # Keep previous API-Football Arab/CAF matches unless we refresh them this cycle
+    caf_matches = [m for m in payload.get("matches", []) if str(m.get("id", "")).startswith("af-")]
+    if af_key and should_poll_api_football(payload.get("_lastApiFootballAt", ""), min_interval_minutes=20):
+        try:
+            fetched_caf = fetch_api_football_arab_caf(af_key)
+            payload["_lastApiFootballAt"] = now_iso
+            if fetched_caf:
+                caf_matches = fetched_caf
+                payload["source"] = "football-data.org+api-football"
+            print(f"API-Football returned {len(fetched_caf)} Arab/African matches.")
+        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
+            print(f"API-Football fetch skipped ({exc}).")
+
+    if eu_matches is not None:
+        combined = list(eu_matches) + list(caf_matches)
+        payload["matches"] = combined
+        payload["note"] = f"Synced {len(eu_matches)} EU matches + {len(caf_matches)} Arab/CAF matches."
 
     new_matches_json = json.dumps(payload.get("matches", []), ensure_ascii=False, sort_keys=True)
     if os.path.exists(FEED_PATH) and new_matches_json == old_matches_json:

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:17:23Z",
+  "updatedAt": "2026-12-21T22:55:32Z",
   "source": "football-data.org",
   "note": "Synced 19 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -42,25 +42,6 @@
       "importance": 74
     },
     {
-      "id": "fd-558487",
-      "day": "yesterday",
-      "leagueId": "seriea",
-      "leagueAr": "الدوري الإيطالي",
-      "leagueEn": "Serie A",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "تورينو",
-      "homeEn": "Torino",
-      "homeLogo": "https://crests.football-data.org/586.png",
-      "awayAr": "كالياري",
-      "awayEn": "Cagliari",
-      "awayLogo": "https://crests.football-data.org/104.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "1 - 0",
-      "importance": 74
-    },
-    {
       "id": "fd-560693",
       "day": "yesterday",
       "leagueId": "epl",
@@ -99,22 +80,22 @@
       "importance": 76
     },
     {
-      "id": "fd-558488",
+      "id": "fd-558487",
       "day": "yesterday",
       "leagueId": "seriea",
       "leagueAr": "الدوري الإيطالي",
       "leagueEn": "Serie A",
       "roundAr": "الجولة 16",
       "roundEn": "MD16",
-      "homeAr": "فينيزيا",
-      "homeEn": "Venezia FC",
-      "homeLogo": "https://crests.football-data.org/454.png",
-      "awayAr": "مونزا",
-      "awayEn": "Monza",
-      "awayLogo": "https://crests.football-data.org/5911.png",
+      "homeAr": "تورينو",
+      "homeEn": "Torino",
+      "homeLogo": "https://crests.football-data.org/586.png",
+      "awayAr": "كالياري",
+      "awayEn": "Cagliari",
+      "awayLogo": "https://crests.football-data.org/104.png",
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "status": "FT",
-      "score": "1 - 2",
+      "score": "1 - 0",
       "importance": 74
     },
     {
@@ -135,6 +116,25 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 76
+    },
+    {
+      "id": "fd-558488",
+      "day": "yesterday",
+      "leagueId": "seriea",
+      "leagueAr": "الدوري الإيطالي",
+      "leagueEn": "Serie A",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "فينيزيا",
+      "homeEn": "Venezia FC",
+      "homeLogo": "https://crests.football-data.org/454.png",
+      "awayAr": "مونزا",
+      "awayEn": "Monza",
+      "awayLogo": "https://crests.football-data.org/5911.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "1 - 2",
+      "importance": 74
     },
     {
       "id": "fd-565897",
@@ -406,5 +406,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-21T22:17:23Z"
+  "_lastApiFootballAt": "2026-12-21T22:55:32Z"
 }

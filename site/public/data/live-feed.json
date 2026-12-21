@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:26:06Z",
+  "updatedAt": "2026-12-21T12:09:02Z",
   "source": "football-data.org+api-football",
   "note": "Synced 19 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -42,25 +42,6 @@
       "importance": 74
     },
     {
-      "id": "fd-560693",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "برايتون",
-      "homeEn": "Brighton Hove",
-      "homeLogo": "https://crests.football-data.org/397.png",
-      "awayAr": "إيبسويتش تاون",
-      "awayEn": "Ipswich Town",
-      "awayLogo": "https://crests.football-data.org/349.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "4 - 0",
-      "importance": 80
-    },
-    {
       "id": "fd-560697",
       "day": "yesterday",
       "leagueId": "epl",
@@ -99,23 +80,23 @@
       "importance": 74
     },
     {
-      "id": "fd-558488",
+      "id": "fd-560693",
       "day": "yesterday",
-      "leagueId": "seriea",
-      "leagueAr": "الدوري الإيطالي",
-      "leagueEn": "Serie A",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
       "roundAr": "الجولة 16",
       "roundEn": "MD16",
-      "homeAr": "فينيزيا",
-      "homeEn": "Venezia FC",
-      "homeLogo": "https://crests.football-data.org/454.png",
-      "awayAr": "مونزا",
-      "awayEn": "Monza",
-      "awayLogo": "https://crests.football-data.org/5911.png",
+      "homeAr": "برايتون",
+      "homeEn": "Brighton Hove",
+      "homeLogo": "https://crests.football-data.org/397.png",
+      "awayAr": "إيبسويتش تاون",
+      "awayEn": "Ipswich Town",
+      "awayLogo": "https://crests.football-data.org/349.png",
       "kickoffUtc": "2026-12-20T14:00:00Z",
       "status": "FT",
-      "score": "1 - 2",
-      "importance": 74
+      "score": "4 - 0",
+      "importance": 80
     },
     {
       "id": "fd-560694",
@@ -135,6 +116,25 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 76
+    },
+    {
+      "id": "fd-558488",
+      "day": "yesterday",
+      "leagueId": "seriea",
+      "leagueAr": "الدوري الإيطالي",
+      "leagueEn": "Serie A",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "فينيزيا",
+      "homeEn": "Venezia FC",
+      "homeLogo": "https://crests.football-data.org/454.png",
+      "awayAr": "مونزا",
+      "awayEn": "Monza",
+      "awayLogo": "https://crests.football-data.org/5911.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "1 - 2",
+      "importance": 74
     },
     {
       "id": "fd-565897",
@@ -327,25 +327,6 @@
       "importance": 92
     },
     {
-      "id": "fd-560701",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "تشيلسي",
-      "homeEn": "Chelsea",
-      "homeLogo": "https://crests.football-data.org/61.png",
-      "awayAr": "أستون فيلا",
-      "awayEn": "Aston Villa",
-      "awayLogo": "https://crests.football-data.org/58.png",
-      "kickoffUtc": "2026-12-21T20:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 94
-    },
-    {
       "id": "fd-564788",
       "day": "today",
       "leagueId": "laliga",
@@ -363,6 +344,25 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 82
+    },
+    {
+      "id": "fd-560701",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "تشيلسي",
+      "homeEn": "Chelsea",
+      "homeLogo": "https://crests.football-data.org/61.png",
+      "awayAr": "أستون فيلا",
+      "awayEn": "Aston Villa",
+      "awayLogo": "https://crests.football-data.org/58.png",
+      "kickoffUtc": "2026-12-21T20:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 94
     },
     {
       "id": "af-1603051",
@@ -406,5 +406,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-21T11:26:06Z"
+  "_lastApiFootballAt": "2026-12-21T12:09:02Z"
 }

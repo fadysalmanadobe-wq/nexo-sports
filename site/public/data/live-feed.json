@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:01:51Z",
+  "updatedAt": "2026-12-21T21:39:24Z",
   "source": "football-data.org",
   "note": "Synced 19 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -175,25 +175,6 @@
       "importance": 92
     },
     {
-      "id": "fd-565900",
-      "day": "yesterday",
-      "leagueId": "bundesliga",
-      "leagueAr": "الدوري الألماني",
-      "leagueEn": "Bundesliga",
-      "roundAr": "الجولة 14",
-      "roundEn": "MD14",
-      "homeAr": "أونيون برلين",
-      "homeEn": "Union Berlin",
-      "homeLogo": "https://crests.football-data.org/28.png",
-      "awayAr": "هوفنهايم",
-      "awayEn": "Hoffenheim",
-      "awayLogo": "https://crests.football-data.org/2.png",
-      "kickoffUtc": "2026-12-20T16:30:00Z",
-      "status": "FT",
-      "score": "1 - 5",
-      "importance": 72
-    },
-    {
       "id": "fd-560699",
       "day": "yesterday",
       "leagueId": "epl",
@@ -211,6 +192,25 @@
       "status": "FT",
       "score": "3 - 2",
       "importance": 98
+    },
+    {
+      "id": "fd-565900",
+      "day": "yesterday",
+      "leagueId": "bundesliga",
+      "leagueAr": "الدوري الألماني",
+      "leagueEn": "Bundesliga",
+      "roundAr": "الجولة 14",
+      "roundEn": "MD14",
+      "homeAr": "أونيون برلين",
+      "homeEn": "Union Berlin",
+      "homeLogo": "https://crests.football-data.org/28.png",
+      "awayAr": "هوفنهايم",
+      "awayEn": "Hoffenheim",
+      "awayLogo": "https://crests.football-data.org/2.png",
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "status": "FT",
+      "score": "1 - 5",
+      "importance": 72
     },
     {
       "id": "fd-558485",
@@ -342,7 +342,7 @@
       "awayLogo": "https://crests.football-data.org/90.png",
       "kickoffUtc": "2026-12-21T20:00:00Z",
       "status": "LIVE",
-      "score": "0 - 1",
+      "score": "2 - 1",
       "importance": 82
     },
     {
@@ -361,7 +361,7 @@
       "awayLogo": "https://crests.football-data.org/58.png",
       "kickoffUtc": "2026-12-21T20:00:00Z",
       "status": "LIVE",
-      "score": "0 - 2",
+      "score": "1 - 2",
       "importance": 94
     },
     {
@@ -406,5 +406,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-21T21:01:51Z"
+  "_lastApiFootballAt": "2026-12-21T21:39:24Z"
 }

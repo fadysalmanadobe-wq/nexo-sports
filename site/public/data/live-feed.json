@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:24:17Z",
+  "updatedAt": "2026-12-21T23:55:16Z",
   "source": "football-data.org",
   "note": "Synced 19 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -80,6 +80,25 @@
       "importance": 74
     },
     {
+      "id": "fd-560693",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "برايتون",
+      "homeEn": "Brighton Hove",
+      "homeLogo": "https://crests.football-data.org/397.png",
+      "awayAr": "إيبسويتش تاون",
+      "awayEn": "Ipswich Town",
+      "awayLogo": "https://crests.football-data.org/349.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "4 - 0",
+      "importance": 80
+    },
+    {
       "id": "fd-560697",
       "day": "yesterday",
       "leagueId": "epl",
@@ -116,25 +135,6 @@
       "status": "FT",
       "score": "1 - 0",
       "importance": 74
-    },
-    {
-      "id": "fd-560693",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "برايتون",
-      "homeEn": "Brighton Hove",
-      "homeLogo": "https://crests.football-data.org/397.png",
-      "awayAr": "إيبسويتش تاون",
-      "awayEn": "Ipswich Town",
-      "awayLogo": "https://crests.football-data.org/349.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "4 - 0",
-      "importance": 80
     },
     {
       "id": "fd-565897",
@@ -327,25 +327,6 @@
       "importance": 92
     },
     {
-      "id": "fd-564788",
-      "day": "today",
-      "leagueId": "laliga",
-      "leagueAr": "الدوري الإسباني",
-      "leagueEn": "La Liga",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "أتلتيك بيلباو",
-      "homeEn": "Athletic",
-      "homeLogo": "https://crests.football-data.org/77.png",
-      "awayAr": "ريال بيتيس",
-      "awayEn": "Real Betis",
-      "awayLogo": "https://crests.football-data.org/90.png",
-      "kickoffUtc": "2026-12-21T20:00:00Z",
-      "status": "FT",
-      "score": "2 - 1",
-      "importance": 82
-    },
-    {
       "id": "fd-560701",
       "day": "today",
       "leagueId": "epl",
@@ -360,9 +341,28 @@
       "awayEn": "Aston Villa",
       "awayLogo": "https://crests.football-data.org/58.png",
       "kickoffUtc": "2026-12-21T20:00:00Z",
-      "status": "FT",
-      "score": "0 - 2",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 94
+    },
+    {
+      "id": "fd-564788",
+      "day": "today",
+      "leagueId": "laliga",
+      "leagueAr": "الدوري الإسباني",
+      "leagueEn": "La Liga",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "أتلتيك بيلباو",
+      "homeEn": "Athletic",
+      "homeLogo": "https://crests.football-data.org/77.png",
+      "awayAr": "ريال بيتيس",
+      "awayEn": "Real Betis",
+      "awayLogo": "https://crests.football-data.org/90.png",
+      "kickoffUtc": "2026-12-21T20:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 82
     },
     {
       "id": "af-1603051",
@@ -406,5 +406,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-21T23:24:17Z"
+  "_lastApiFootballAt": "2026-12-21T23:55:16Z"
 }

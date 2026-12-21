@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:58:23Z",
+  "updatedAt": "2026-12-21T09:49:44Z",
   "source": "football-data.org+api-football",
   "note": "Synced 19 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -80,6 +80,25 @@
       "importance": 76
     },
     {
+      "id": "fd-560697",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "سندرلاند",
+      "homeEn": "Sunderland",
+      "homeLogo": "https://crests.football-data.org/71.png",
+      "awayAr": "كريستال بالاس",
+      "awayEn": "Crystal Palace",
+      "awayLogo": "https://crests.football-data.org/354.png",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "status": "FT",
+      "score": "2 - 2",
+      "importance": 76
+    },
+    {
       "id": "fd-558487",
       "day": "yesterday",
       "leagueId": "seriea",
@@ -116,25 +135,6 @@
       "status": "FT",
       "score": "4 - 0",
       "importance": 80
-    },
-    {
-      "id": "fd-560697",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "سندرلاند",
-      "homeEn": "Sunderland",
-      "homeLogo": "https://crests.football-data.org/71.png",
-      "awayAr": "كريستال بالاس",
-      "awayEn": "Crystal Palace",
-      "awayLogo": "https://crests.football-data.org/354.png",
-      "kickoffUtc": "2026-12-20T14:00:00Z",
-      "status": "FT",
-      "score": "2 - 2",
-      "importance": 76
     },
     {
       "id": "fd-565897",
@@ -406,5 +406,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-21T08:58:23Z"
+  "_lastApiFootballAt": "2026-12-21T09:49:44Z"
 }

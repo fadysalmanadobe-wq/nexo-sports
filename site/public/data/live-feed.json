@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-22T11:27:02Z",
+  "updatedAt": "2026-12-22T12:57:19Z",
   "source": "football-data.org",
   "note": "Synced 2 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560701",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 16",
-      "roundEn": "MD16",
-      "homeAr": "تشيلسي",
-      "homeEn": "Chelsea",
-      "homeLogo": "https://crests.football-data.org/61.png",
-      "awayAr": "أستون فيلا",
-      "awayEn": "Aston Villa",
-      "awayLogo": "https://crests.football-data.org/58.png",
-      "kickoffUtc": "2026-12-21T20:00:00Z",
-      "status": "FT",
-      "score": "0 - 2",
-      "importance": 94
-    },
     {
       "id": "fd-564788",
       "day": "yesterday",
@@ -40,6 +21,25 @@
       "status": "FT",
       "score": "2 - 1",
       "importance": 82
+    },
+    {
+      "id": "fd-560701",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 16",
+      "roundEn": "MD16",
+      "homeAr": "تشيلسي",
+      "homeEn": "Chelsea",
+      "homeLogo": "https://crests.football-data.org/61.png",
+      "awayAr": "أستون فيلا",
+      "awayEn": "Aston Villa",
+      "awayLogo": "https://crests.football-data.org/58.png",
+      "kickoffUtc": "2026-12-21T20:00:00Z",
+      "status": "FT",
+      "score": "0 - 2",
+      "importance": 94
     },
     {
       "id": "af-1603051",
@@ -83,5 +83,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-22T11:27:02Z"
+  "_lastApiFootballAt": "2026-12-22T12:57:19Z"
 }

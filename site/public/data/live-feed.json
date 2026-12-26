@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:23:50Z",
+  "updatedAt": "2026-12-26T20:56:09Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -133,7 +133,7 @@
       "awayLogo": "https://crests.football-data.org/65.png",
       "kickoffUtc": "2026-12-26T20:00:00Z",
       "status": "LIVE",
-      "score": "0 - 1",
+      "score": "1 - 2",
       "importance": 94
     },
     {
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-26T20:23:50Z"
+  "_lastApiFootballAt": "2026-12-26T20:56:09Z"
 }

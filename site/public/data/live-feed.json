@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:20:42Z",
+  "updatedAt": "2026-12-26T13:13:09Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -18,8 +18,8 @@
       "awayEn": "Leeds United",
       "awayLogo": "https://crests.football-data.org/341.png",
       "kickoffUtc": "2026-12-26T12:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "2 - 0",
       "importance": 80
     },
     {
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-26T12:20:42Z"
+  "_lastApiFootballAt": "2026-12-26T13:13:09Z"
 }

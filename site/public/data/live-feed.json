@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:48:05Z",
+  "updatedAt": "2026-12-26T18:14:54Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -18,46 +18,8 @@
       "awayEn": "Leeds United",
       "awayLogo": "https://crests.football-data.org/341.png",
       "kickoffUtc": "2026-12-26T12:30:00Z",
-      "status": "FT",
-      "score": "2 - 0",
-      "importance": 80
-    },
-    {
-      "id": "fd-560705",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "إيفرتون",
-      "homeEn": "Everton",
-      "homeLogo": "https://crests.football-data.org/62.png",
-      "awayAr": "سندرلاند",
-      "awayEn": "Sunderland",
-      "awayLogo": "https://crests.football-data.org/71.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 2",
-      "importance": 76
-    },
-    {
-      "id": "fd-560708",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "فولهام",
-      "homeEn": "Fulham",
-      "homeLogo": "https://crests.football-data.org/63.png",
-      "awayAr": "برايتون",
-      "awayEn": "Brighton Hove",
-      "awayLogo": "https://crests.football-data.org/397.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 4",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 80
     },
     {
@@ -75,8 +37,8 @@
       "awayEn": "Brentford",
       "awayLogo": "https://crests.football-data.org/402.png",
       "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 0",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 76
     },
     {
@@ -94,9 +56,47 @@
       "awayEn": "Bournemouth",
       "awayLogo": "https://crests.football-data.org/bournemouth.png",
       "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "1 - 0",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 90
+    },
+    {
+      "id": "fd-560705",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "إيفرتون",
+      "homeEn": "Everton",
+      "homeLogo": "https://crests.football-data.org/62.png",
+      "awayAr": "سندرلاند",
+      "awayEn": "Sunderland",
+      "awayLogo": "https://crests.football-data.org/71.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 76
+    },
+    {
+      "id": "fd-560708",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "فولهام",
+      "homeEn": "Fulham",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayAr": "برايتون",
+      "awayEn": "Brighton Hove",
+      "awayLogo": "https://crests.football-data.org/397.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 80
     },
     {
       "id": "fd-560710",
@@ -113,8 +113,8 @@
       "awayEn": "Liverpool",
       "awayLogo": "https://crests.football-data.org/64.png",
       "kickoffUtc": "2026-12-26T17:30:00Z",
-      "status": "LIVE",
-      "score": "0 - 0",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 90
     },
     {
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-26T17:48:05Z"
+  "_lastApiFootballAt": "2026-12-26T18:14:54Z"
 }

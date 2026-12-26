@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:57:30Z",
+  "updatedAt": "2026-12-26T20:23:50Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -132,8 +132,8 @@
       "awayEn": "Man City",
       "awayLogo": "https://crests.football-data.org/65.png",
       "kickoffUtc": "2026-12-26T20:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "0 - 1",
       "importance": 94
     },
     {
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-26T19:57:30Z"
+  "_lastApiFootballAt": "2026-12-26T20:23:50Z"
 }

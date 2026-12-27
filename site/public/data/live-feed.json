@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:51:36Z",
+  "updatedAt": "2026-12-27T13:34:47Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -42,6 +42,25 @@
       "importance": 80
     },
     {
+      "id": "fd-560711",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "إيبسويتش تاون",
+      "homeEn": "Ipswich Town",
+      "homeLogo": "https://crests.football-data.org/349.png",
+      "awayAr": "برينتفورد",
+      "awayEn": "Brentford",
+      "awayLogo": "https://crests.football-data.org/402.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "FT",
+      "score": "0 - 0",
+      "importance": 76
+    },
+    {
       "id": "fd-560709",
       "day": "yesterday",
       "leagueId": "epl",
@@ -77,25 +96,6 @@
       "kickoffUtc": "2026-12-26T15:00:00Z",
       "status": "FT",
       "score": "0 - 2",
-      "importance": 76
-    },
-    {
-      "id": "fd-560711",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "إيبسويتش تاون",
-      "homeEn": "Ipswich Town",
-      "homeLogo": "https://crests.football-data.org/349.png",
-      "awayAr": "برينتفورد",
-      "awayEn": "Brentford",
-      "awayLogo": "https://crests.football-data.org/402.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 0",
       "importance": 76
     },
     {
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-27T12:51:36Z"
+  "_lastApiFootballAt": "2026-12-27T13:34:47Z"
 }

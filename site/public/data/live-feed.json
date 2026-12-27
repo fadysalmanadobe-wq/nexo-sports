@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:44:51Z",
+  "updatedAt": "2026-12-27T16:17:11Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -21,6 +21,25 @@
       "status": "FT",
       "score": "2 - 0",
       "importance": 80
+    },
+    {
+      "id": "fd-560709",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "توتنهام هوتسبير",
+      "homeEn": "Tottenham",
+      "homeLogo": "https://crests.football-data.org/73.png",
+      "awayAr": "بورنموث",
+      "awayEn": "Bournemouth",
+      "awayLogo": "https://crests.football-data.org/bournemouth.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "FT",
+      "score": "1 - 0",
+      "importance": 90
     },
     {
       "id": "fd-560705",
@@ -59,25 +78,6 @@
       "status": "FT",
       "score": "0 - 0",
       "importance": 76
-    },
-    {
-      "id": "fd-560709",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "توتنهام هوتسبير",
-      "homeEn": "Tottenham",
-      "homeLogo": "https://crests.football-data.org/73.png",
-      "awayAr": "بورنموث",
-      "awayEn": "Bournemouth",
-      "awayLogo": "https://crests.football-data.org/bournemouth.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "1 - 0",
-      "importance": 90
     },
     {
       "id": "fd-560708",
@@ -151,8 +151,8 @@
       "awayEn": "Chelsea",
       "awayLogo": "https://crests.football-data.org/61.png",
       "kickoffUtc": "2026-12-27T14:00:00Z",
-      "status": "LIVE",
-      "score": "1 - 3",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 90
     },
     {
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-27T15:44:51Z"
+  "_lastApiFootballAt": "2026-12-27T16:17:11Z"
 }

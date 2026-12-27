@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:11:09Z",
+  "updatedAt": "2026-12-27T08:49:53Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -21,44 +21,6 @@
       "status": "FT",
       "score": "2 - 0",
       "importance": 80
-    },
-    {
-      "id": "fd-560708",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "فولهام",
-      "homeEn": "Fulham",
-      "homeLogo": "https://crests.football-data.org/63.png",
-      "awayAr": "برايتون",
-      "awayEn": "Brighton Hove",
-      "awayLogo": "https://crests.football-data.org/397.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 4",
-      "importance": 80
-    },
-    {
-      "id": "fd-560711",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "إيبسويتش تاون",
-      "homeEn": "Ipswich Town",
-      "homeLogo": "https://crests.football-data.org/349.png",
-      "awayAr": "برينتفورد",
-      "awayEn": "Brentford",
-      "awayLogo": "https://crests.football-data.org/402.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 0",
-      "importance": 76
     },
     {
       "id": "fd-560709",
@@ -97,6 +59,44 @@
       "status": "FT",
       "score": "0 - 2",
       "importance": 76
+    },
+    {
+      "id": "fd-560711",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "إيبسويتش تاون",
+      "homeEn": "Ipswich Town",
+      "homeLogo": "https://crests.football-data.org/349.png",
+      "awayAr": "برينتفورد",
+      "awayEn": "Brentford",
+      "awayLogo": "https://crests.football-data.org/402.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "FT",
+      "score": "0 - 0",
+      "importance": 76
+    },
+    {
+      "id": "fd-560708",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "فولهام",
+      "homeEn": "Fulham",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayAr": "برايتون",
+      "awayEn": "Brighton Hove",
+      "awayLogo": "https://crests.football-data.org/397.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "FT",
+      "score": "0 - 4",
+      "importance": 80
     },
     {
       "id": "fd-560710",
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-27T08:11:09Z"
+  "_lastApiFootballAt": "2026-12-27T08:49:53Z"
 }

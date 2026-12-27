@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:56:19Z",
+  "updatedAt": "2026-12-27T19:28:25Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -189,8 +189,8 @@
       "awayEn": "Arsenal",
       "awayLogo": "https://crests.football-data.org/57.png",
       "kickoffUtc": "2026-12-27T19:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "LIVE",
+      "score": "0 - 0",
       "importance": 90
     },
     {
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-27T18:56:19Z"
+  "_lastApiFootballAt": "2026-12-27T19:28:25Z"
 }

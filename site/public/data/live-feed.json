@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:26:39Z",
+  "updatedAt": "2026-12-27T21:57:54Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -21,6 +21,25 @@
       "status": "FT",
       "score": "2 - 0",
       "importance": 80
+    },
+    {
+      "id": "fd-560705",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 17",
+      "roundEn": "MD17",
+      "homeAr": "إيفرتون",
+      "homeEn": "Everton",
+      "homeLogo": "https://crests.football-data.org/62.png",
+      "awayAr": "سندرلاند",
+      "awayEn": "Sunderland",
+      "awayLogo": "https://crests.football-data.org/71.png",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "status": "FT",
+      "score": "0 - 2",
+      "importance": 76
     },
     {
       "id": "fd-560711",
@@ -59,25 +78,6 @@
       "status": "FT",
       "score": "1 - 0",
       "importance": 90
-    },
-    {
-      "id": "fd-560705",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 17",
-      "roundEn": "MD17",
-      "homeAr": "إيفرتون",
-      "homeEn": "Everton",
-      "homeLogo": "https://crests.football-data.org/62.png",
-      "awayAr": "سندرلاند",
-      "awayEn": "Sunderland",
-      "awayLogo": "https://crests.football-data.org/71.png",
-      "kickoffUtc": "2026-12-26T15:00:00Z",
-      "status": "FT",
-      "score": "0 - 2",
-      "importance": 76
     },
     {
       "id": "fd-560708",
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-27T21:26:39Z"
+  "_lastApiFootballAt": "2026-12-27T21:57:54Z"
 }

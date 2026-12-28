@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:25:03Z",
+  "updatedAt": "2026-12-28T11:21:54Z",
   "source": "football-data.org",
   "note": "Synced 3 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -18,8 +18,8 @@
       "awayEn": "Chelsea",
       "awayLogo": "https://crests.football-data.org/61.png",
       "kickoffUtc": "2026-12-27T14:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 3",
       "importance": 90
     },
     {
@@ -37,8 +37,8 @@
       "awayEn": "Nottingham",
       "awayLogo": "https://crests.football-data.org/351.png",
       "kickoffUtc": "2026-12-27T16:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "2 - 0",
       "importance": 90
     },
     {
@@ -56,8 +56,8 @@
       "awayEn": "Arsenal",
       "awayLogo": "https://crests.football-data.org/57.png",
       "kickoffUtc": "2026-12-27T19:00:00Z",
-      "status": "UPCOMING",
-      "score": null,
+      "status": "FT",
+      "score": "1 - 1",
       "importance": 90
     },
     {
@@ -102,5 +102,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-28T03:25:03Z"
+  "_lastApiFootballAt": "2026-12-28T11:21:54Z"
 }

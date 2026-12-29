@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-29T07:19:51Z",
+  "updatedAt": "2026-12-29T08:22:59Z",
   "source": "football-data.org",
   "note": "Synced 3 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560716",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "هال سيتي",
-      "homeEn": "Hull City",
-      "homeLogo": "https://crests.football-data.org/322.png",
-      "awayAr": "ليدز يونايتد",
-      "awayEn": "Leeds United",
-      "awayLogo": "https://crests.football-data.org/341.png",
-      "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 76
-    },
     {
       "id": "fd-560719",
       "day": "today",
@@ -40,6 +21,25 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 94
+    },
+    {
+      "id": "fd-560716",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "هال سيتي",
+      "homeEn": "Hull City",
+      "homeLogo": "https://crests.football-data.org/322.png",
+      "awayAr": "ليدز يونايتد",
+      "awayEn": "Leeds United",
+      "awayLogo": "https://crests.football-data.org/341.png",
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 76
     },
     {
       "id": "fd-560720",
@@ -102,5 +102,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-29T07:19:51Z"
+  "_lastApiFootballAt": "2026-12-29T08:22:59Z"
 }

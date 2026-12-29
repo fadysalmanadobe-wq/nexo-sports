@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-29T22:45:31Z",
+  "updatedAt": "2026-12-29T23:49:36Z",
   "source": "football-data.org",
   "note": "Synced 3 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560719",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "توتنهام هوتسبير",
-      "homeEn": "Tottenham",
-      "homeLogo": "https://crests.football-data.org/73.png",
-      "awayAr": "برايتون",
-      "awayEn": "Brighton Hove",
-      "awayLogo": "https://crests.football-data.org/397.png",
-      "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "FT",
-      "score": "1 - 1",
-      "importance": 94
-    },
     {
       "id": "fd-560716",
       "day": "today",
@@ -40,6 +21,25 @@
       "status": "FT",
       "score": "0 - 5",
       "importance": 76
+    },
+    {
+      "id": "fd-560719",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "توتنهام هوتسبير",
+      "homeEn": "Tottenham",
+      "homeLogo": "https://crests.football-data.org/73.png",
+      "awayAr": "برايتون",
+      "awayEn": "Brighton Hove",
+      "awayLogo": "https://crests.football-data.org/397.png",
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "status": "FT",
+      "score": "1 - 1",
+      "importance": 94
     },
     {
       "id": "fd-560720",
@@ -102,5 +102,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-29T22:45:31Z"
+  "_lastApiFootballAt": "2026-12-29T23:49:36Z"
 }

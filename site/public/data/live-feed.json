@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-30T10:49:23Z",
+  "updatedAt": "2026-12-30T11:26:42Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560716",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "هال سيتي",
-      "homeEn": "Hull City",
-      "homeLogo": "https://crests.football-data.org/322.png",
-      "awayAr": "ليدز يونايتد",
-      "awayEn": "Leeds United",
-      "awayLogo": "https://crests.football-data.org/341.png",
-      "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "FT",
-      "score": "0 - 5",
-      "importance": 76
-    },
     {
       "id": "fd-560719",
       "day": "yesterday",
@@ -42,6 +23,25 @@
       "importance": 94
     },
     {
+      "id": "fd-560716",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "هال سيتي",
+      "homeEn": "Hull City",
+      "homeLogo": "https://crests.football-data.org/322.png",
+      "awayAr": "ليدز يونايتد",
+      "awayEn": "Leeds United",
+      "awayLogo": "https://crests.football-data.org/341.png",
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "status": "FT",
+      "score": "0 - 5",
+      "importance": 76
+    },
+    {
       "id": "fd-560720",
       "day": "yesterday",
       "leagueId": "epl",
@@ -58,25 +58,6 @@
       "kickoffUtc": "2026-12-29T20:15:00Z",
       "status": "FT",
       "score": "0 - 0",
-      "importance": 90
-    },
-    {
-      "id": "fd-560712",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "فولهام",
-      "homeEn": "Fulham",
-      "homeLogo": "https://crests.football-data.org/63.png",
-      "awayAr": "أرسنال",
-      "awayEn": "Arsenal",
-      "awayLogo": "https://crests.football-data.org/57.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
       "importance": 90
     },
     {
@@ -156,23 +137,23 @@
       "importance": 76
     },
     {
-      "id": "fd-560714",
+      "id": "fd-560712",
       "day": "today",
       "leagueId": "epl",
       "leagueAr": "الدوري الإنجليزي",
       "leagueEn": "Premier League",
       "roundAr": "الجولة 18",
       "roundEn": "MD18",
-      "homeAr": "أستون فيلا",
-      "homeEn": "Aston Villa",
-      "homeLogo": "https://crests.football-data.org/58.png",
-      "awayAr": "ليفربول",
-      "awayEn": "Liverpool",
-      "awayLogo": "https://crests.football-data.org/64.png",
-      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "homeAr": "فولهام",
+      "homeEn": "Fulham",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayAr": "أرسنال",
+      "awayEn": "Arsenal",
+      "awayLogo": "https://crests.football-data.org/57.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
       "status": "UPCOMING",
       "score": null,
-      "importance": 94
+      "importance": 90
     },
     {
       "id": "fd-560718",
@@ -192,6 +173,25 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 90
+    },
+    {
+      "id": "fd-560714",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "أستون فيلا",
+      "homeEn": "Aston Villa",
+      "homeLogo": "https://crests.football-data.org/58.png",
+      "awayAr": "ليفربول",
+      "awayEn": "Liverpool",
+      "awayLogo": "https://crests.football-data.org/64.png",
+      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 94
     },
     {
       "id": "af-1603051",
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-30T10:49:23Z"
+  "_lastApiFootballAt": "2026-12-30T11:26:42Z"
 }

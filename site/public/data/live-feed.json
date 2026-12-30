@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-30T15:23:11Z",
+  "updatedAt": "2026-12-30T16:11:01Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560719",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "توتنهام هوتسبير",
-      "homeEn": "Tottenham",
-      "homeLogo": "https://crests.football-data.org/73.png",
-      "awayAr": "برايتون",
-      "awayEn": "Brighton Hove",
-      "awayLogo": "https://crests.football-data.org/397.png",
-      "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "FT",
-      "score": "1 - 1",
-      "importance": 94
-    },
     {
       "id": "fd-560716",
       "day": "yesterday",
@@ -42,6 +23,25 @@
       "importance": 76
     },
     {
+      "id": "fd-560719",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "توتنهام هوتسبير",
+      "homeEn": "Tottenham",
+      "homeLogo": "https://crests.football-data.org/73.png",
+      "awayAr": "برايتون",
+      "awayEn": "Brighton Hove",
+      "awayLogo": "https://crests.football-data.org/397.png",
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "status": "FT",
+      "score": "1 - 1",
+      "importance": 94
+    },
+    {
       "id": "fd-560720",
       "day": "yesterday",
       "leagueId": "epl",
@@ -58,6 +58,25 @@
       "kickoffUtc": "2026-12-29T20:15:00Z",
       "status": "FT",
       "score": "0 - 0",
+      "importance": 90
+    },
+    {
+      "id": "fd-560712",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "فولهام",
+      "homeEn": "Fulham",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayAr": "أرسنال",
+      "awayEn": "Arsenal",
+      "awayLogo": "https://crests.football-data.org/57.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "status": "UPCOMING",
+      "score": null,
       "importance": 90
     },
     {
@@ -135,25 +154,6 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 80
-    },
-    {
-      "id": "fd-560712",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "فولهام",
-      "homeEn": "Fulham",
-      "homeLogo": "https://crests.football-data.org/63.png",
-      "awayAr": "أرسنال",
-      "awayEn": "Arsenal",
-      "awayLogo": "https://crests.football-data.org/57.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 90
     },
     {
       "id": "fd-560718",
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-30T15:23:11Z"
+  "_lastApiFootballAt": "2026-12-30T16:11:01Z"
 }

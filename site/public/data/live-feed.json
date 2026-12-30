@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:57:37Z",
+  "updatedAt": "2026-12-30T04:47:20Z",
   "source": "football-data.org",
   "note": "Synced 10 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -156,25 +156,6 @@
       "importance": 76
     },
     {
-      "id": "fd-560718",
-      "day": "today",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "إيبسويتش تاون",
-      "homeEn": "Ipswich Town",
-      "homeLogo": "https://crests.football-data.org/349.png",
-      "awayAr": "تشيلسي",
-      "awayEn": "Chelsea",
-      "awayLogo": "https://crests.football-data.org/61.png",
-      "kickoffUtc": "2026-12-30T20:15:00Z",
-      "status": "UPCOMING",
-      "score": null,
-      "importance": 90
-    },
-    {
       "id": "fd-560714",
       "day": "today",
       "leagueId": "epl",
@@ -192,6 +173,25 @@
       "status": "UPCOMING",
       "score": null,
       "importance": 94
+    },
+    {
+      "id": "fd-560718",
+      "day": "today",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "إيبسويتش تاون",
+      "homeEn": "Ipswich Town",
+      "homeLogo": "https://crests.football-data.org/349.png",
+      "awayAr": "تشيلسي",
+      "awayEn": "Chelsea",
+      "awayLogo": "https://crests.football-data.org/61.png",
+      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "status": "UPCOMING",
+      "score": null,
+      "importance": 90
     },
     {
       "id": "af-1603051",
@@ -235,5 +235,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-30T03:57:37Z"
+  "_lastApiFootballAt": "2026-12-30T04:47:20Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:06:07Z",
+  "updatedAt": "2026-12-31T11:45:46Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -42,6 +42,25 @@
       "importance": 76
     },
     {
+      "id": "fd-560721",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "كريستال بالاس",
+      "homeEn": "Crystal Palace",
+      "homeLogo": "https://crests.football-data.org/354.png",
+      "awayAr": "بورنموث",
+      "awayEn": "Bournemouth",
+      "awayLogo": "https://crests.football-data.org/bournemouth.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "status": "FT",
+      "score": "0 - 2",
+      "importance": 76
+    },
+    {
       "id": "fd-560717",
       "day": "yesterday",
       "leagueId": "epl",
@@ -78,25 +97,6 @@
       "status": "FT",
       "score": "1 - 2",
       "importance": 90
-    },
-    {
-      "id": "fd-560721",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "كريستال بالاس",
-      "homeEn": "Crystal Palace",
-      "homeLogo": "https://crests.football-data.org/354.png",
-      "awayAr": "بورنموث",
-      "awayEn": "Bournemouth",
-      "awayLogo": "https://crests.football-data.org/bournemouth.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "FT",
-      "score": "0 - 2",
-      "importance": 76
     },
     {
       "id": "fd-560718",
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-31T11:06:07Z"
+  "_lastApiFootballAt": "2026-12-31T11:45:46Z"
 }

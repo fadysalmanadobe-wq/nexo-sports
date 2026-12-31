@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:33:36Z",
+  "updatedAt": "2026-12-31T10:22:04Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -42,6 +42,25 @@
       "importance": 80
     },
     {
+      "id": "fd-560717",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "مانشستر يونايتد",
+      "homeEn": "Man United",
+      "homeLogo": "https://crests.football-data.org/66.png",
+      "awayAr": "سندرلاند",
+      "awayEn": "Sunderland",
+      "awayLogo": "https://crests.football-data.org/71.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "status": "FT",
+      "score": "2 - 0",
+      "importance": 90
+    },
+    {
       "id": "fd-560712",
       "day": "yesterday",
       "leagueId": "epl",
@@ -78,25 +97,6 @@
       "status": "FT",
       "score": "0 - 2",
       "importance": 76
-    },
-    {
-      "id": "fd-560717",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "مانشستر يونايتد",
-      "homeEn": "Man United",
-      "homeLogo": "https://crests.football-data.org/66.png",
-      "awayAr": "سندرلاند",
-      "awayEn": "Sunderland",
-      "awayLogo": "https://crests.football-data.org/71.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "FT",
-      "score": "2 - 0",
-      "importance": 90
     },
     {
       "id": "fd-560718",
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-31T09:33:36Z"
+  "_lastApiFootballAt": "2026-12-31T10:22:04Z"
 }

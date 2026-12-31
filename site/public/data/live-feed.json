@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:28:02Z",
+  "updatedAt": "2026-12-31T13:28:55Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
@@ -61,25 +61,6 @@
       "importance": 76
     },
     {
-      "id": "fd-560715",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "نيوكاسل يونايتد",
-      "homeEn": "Newcastle",
-      "homeLogo": "https://crests.football-data.org/67.png",
-      "awayAr": "نوتنغهام فورست",
-      "awayEn": "Nottingham",
-      "awayLogo": "https://crests.football-data.org/351.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "FT",
-      "score": "2 - 2",
-      "importance": 80
-    },
-    {
       "id": "fd-560713",
       "day": "yesterday",
       "leagueId": "epl",
@@ -97,6 +78,25 @@
       "status": "FT",
       "score": "1 - 3",
       "importance": 76
+    },
+    {
+      "id": "fd-560715",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "نيوكاسل يونايتد",
+      "homeEn": "Newcastle",
+      "homeLogo": "https://crests.football-data.org/67.png",
+      "awayAr": "نوتنغهام فورست",
+      "awayEn": "Nottingham",
+      "awayLogo": "https://crests.football-data.org/351.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "status": "FT",
+      "score": "2 - 2",
+      "importance": 80
     },
     {
       "id": "fd-560714",
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-31T12:28:02Z"
+  "_lastApiFootballAt": "2026-12-31T13:28:55Z"
 }

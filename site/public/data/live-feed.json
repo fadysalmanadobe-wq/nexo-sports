@@ -1,27 +1,8 @@
 {
-  "updatedAt": "2026-12-31T10:22:04Z",
+  "updatedAt": "2026-12-31T11:06:07Z",
   "source": "football-data.org",
   "note": "Synced 7 EU matches + 2 Arab/CAF matches.",
   "matches": [
-    {
-      "id": "fd-560713",
-      "day": "yesterday",
-      "leagueId": "epl",
-      "leagueAr": "الدوري الإنجليزي",
-      "leagueEn": "Premier League",
-      "roundAr": "الجولة 18",
-      "roundEn": "MD18",
-      "homeAr": "كوفنتري سيتي",
-      "homeEn": "Coventry City",
-      "homeLogo": "https://crests.football-data.org/1076.png",
-      "awayAr": "برينتفورد",
-      "awayEn": "Brentford",
-      "awayLogo": "https://crests.football-data.org/402.png",
-      "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "FT",
-      "score": "1 - 3",
-      "importance": 76
-    },
     {
       "id": "fd-560715",
       "day": "yesterday",
@@ -40,6 +21,25 @@
       "status": "FT",
       "score": "2 - 2",
       "importance": 80
+    },
+    {
+      "id": "fd-560713",
+      "day": "yesterday",
+      "leagueId": "epl",
+      "leagueAr": "الدوري الإنجليزي",
+      "leagueEn": "Premier League",
+      "roundAr": "الجولة 18",
+      "roundEn": "MD18",
+      "homeAr": "كوفنتري سيتي",
+      "homeEn": "Coventry City",
+      "homeLogo": "https://crests.football-data.org/1076.png",
+      "awayAr": "برينتفورد",
+      "awayEn": "Brentford",
+      "awayLogo": "https://crests.football-data.org/402.png",
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "status": "FT",
+      "score": "1 - 3",
+      "importance": 76
     },
     {
       "id": "fd-560717",
@@ -178,5 +178,5 @@
   "ticker": [],
   "news": [],
   "romano": [],
-  "_lastApiFootballAt": "2026-12-31T10:22:04Z"
+  "_lastApiFootballAt": "2026-12-31T11:06:07Z"
 }
